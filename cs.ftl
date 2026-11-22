@@ -152,6 +152,26 @@ streak-title = 🔥 Nejdelší série v chatu
     Šedý plamen — dnes ještě nepsal, série skončí o půlnoci.
 streak-empty = V tomto chatu zatím nejsou žádné série.
 
+# VS
+
+vs-how-to-use = ⚔️ Porovnej svůj chat s jiným veřejným chatem, nebo sebe s členem:
+    <code>/vs @username</code>
+    nebo odpovědí na zprávu člena.
+vs-not-found = {$username} jsem nenašel mezi členy chatu ani ve veřejných skupinách.
+vs-self = Porovnávat se sám se sebou — odvážné, ale nudné 🙃
+vs-no-data = Pro tento chat nebo člena zatím nejsou žádné statistiky.
+vs-title = ⚔️ Kdo vyhraje?
+vs-chat-block = <b>{$title}</b>
+    💬 Zprávy: {$total}
+    👥 Členové: {$users}
+    🔥 Aktivní za 30 dní: {$active}
+    🏆 Top 5:
+    {$top}
+vs-user-block = <b>{$name}</b>
+    💬 Zprávy: {$total}
+    📅 Za 30 dní: {$month}
+    🌱 V chatu od: {$since}
+
 # HISTORY SCANNER
 
 history-scan-prompt = Naskenovat historii chatu, aby se staré zprávy zobrazovaly ve statistikách chatu?
@@ -247,6 +267,7 @@ bot-command-setmybg = Změnit moje pozadí
 bot-command-lang = Změnit jazyk bota
 bot-command-peakdays = Špičkové dny v historii chatu
 bot-command-streak = Nejdelší série v chatu
+bot-command-vs = Porovnat chaty nebo členy
 
 # ERRORS
 

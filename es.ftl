@@ -147,6 +147,26 @@ chat-peak-days = Días de mayor actividad en la historia.
 streak-title = 🔥 Rachas más largas del chat
     Llama gris — aún no ha escrito hoy, la racha termina a medianoche.
 streak-empty = Todavía no hay rachas en este chat.
+
+# VS
+
+vs-how-to-use = ⚔️ Compara tu chat con otro chat público, o a ti mismo con un miembro:
+    <code>/vs @username</code>
+    o responde al mensaje de un miembro.
+vs-not-found = No encontré a {$username} entre los miembros del chat ni en grupos públicos.
+vs-self = Compararte contigo mismo — valiente, pero aburrido 🙃
+vs-no-data = Todavía no hay estadísticas para este chat o miembro.
+vs-title = ⚔️ ¿Quién gana?
+vs-chat-block = <b>{$title}</b>
+    💬 Mensajes: {$total}
+    👥 Miembros: {$users}
+    🔥 Activos en 30 días: {$active}
+    🏆 Top 5:
+    {$top}
+vs-user-block = <b>{$name}</b>
+    💬 Mensajes: {$total}
+    📅 Últimos 30 días: {$month}
+    🌱 En el chat desde: {$since}
 HISTORY SCANNER
 
 history-scan-prompt = ¿Escanear el historial para que los mensajes antiguos aparezcan en las estadísticas?
@@ -217,6 +237,7 @@ bot-command-setmybg = Mi fondo
 bot-command-lang = Cambiar idioma
 bot-command-peakdays = Días pico
 bot-command-streak = Rachas más largas
+bot-command-vs = Comparar chats o miembros
 ERRORS
 
 error-ner-photos = Sin permiso para enviar fotos, gráficos desactivados. Actívalos en /settings tras dar permisos.

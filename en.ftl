@@ -151,6 +151,26 @@ streak-title = 🔥 Longest chat streaks
     Gray flame — no messages today yet, streak ends at midnight.
 streak-empty = No streaks in this chat yet.
 
+# VS
+
+vs-how-to-use = ⚔️ Compare your chat with another public chat, or yourself with a member:
+    <code>/vs @username</code>
+    or reply to a member's message.
+vs-not-found = Couldn't find {$username} among chat members or public groups.
+vs-self = Comparing yourself with yourself — bold, but boring 🙃
+vs-no-data = No stats for this chat or member yet.
+vs-title = ⚔️ Who wins?
+vs-chat-block = <b>{$title}</b>
+    💬 Messages: {$total}
+    👥 Members: {$users}
+    🔥 Active in 30 days: {$active}
+    🏆 Top 5:
+    {$top}
+vs-user-block = <b>{$name}</b>
+    💬 Messages: {$total}
+    📅 Last 30 days: {$month}
+    🌱 In chat since: {$since}
+
 
 # HISTORY SCANNER
 
@@ -247,6 +267,7 @@ bot-command-setmybg = Change my background
 bot-command-lang = Change bot language
 bot-command-peakdays = Peak days in chat history
 bot-command-streak = Longest chat streaks
+bot-command-vs = Compare chats or members
 
 # ERRORS
 

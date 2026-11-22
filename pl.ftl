@@ -153,6 +153,26 @@ streak-title = 🔥 Najdłuższe serie w czacie
     Szary płomień — dziś jeszcze nie pisał, seria skończy się o północy.
 streak-empty = W tym czacie nie ma jeszcze serii.
 
+# VS
+
+vs-how-to-use = ⚔️ Porównaj swój czat z innym publicznym czatem albo siebie z członkiem:
+    <code>/vs @username</code>
+    lub odpowiedz na wiadomość członka.
+vs-not-found = Nie znalazłem {$username} wśród członków czatu ani w publicznych grupach.
+vs-self = Porównywać się z samym sobą — odważne, ale nudne 🙃
+vs-no-data = Dla tego czatu lub członka nie ma jeszcze statystyk.
+vs-title = ⚔️ Kto wygra?
+vs-chat-block = <b>{$title}</b>
+    💬 Wiadomości: {$total}
+    👥 Członkowie: {$users}
+    🔥 Aktywni w 30 dni: {$active}
+    🏆 Top 5:
+    {$top}
+vs-user-block = <b>{$name}</b>
+    💬 Wiadomości: {$total}
+    📅 Ostatnie 30 dni: {$month}
+    🌱 Na czacie od: {$since}
+
 ### HISTORY SCANNER ###
 
 history-scan-prompt = Przeskanować historię czatu, aby stare wiadomości były uwzględnione w statystykach?
@@ -248,6 +268,7 @@ bot-command-setmybg = Zmień moje tło
 bot-command-lang = Zmień język bota
 bot-command-peakdays = Szczytowe dni w historii czatu
 bot-command-streak = Najdłuższe serie w czacie
+bot-command-vs = Porównaj czaty lub członków
 
 ### BŁĘDY ###
 
