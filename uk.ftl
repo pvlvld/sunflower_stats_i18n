@@ -219,8 +219,16 @@ button-close = Закрити
 button-show-commands = Команди бота
 button-add-bot = Додати бота в чат
 button-plz-donate = Задонатити 💸🫰🏻
+button-web-open = 🌻 Відкрити кабінет
+button-web-login = 💻 Увійти в браузері
 button-change-language-menu = Змінити мову 🗣🌏
 
+
+web-login = 🌻 Вебкабінет Соняшника
+
+    Відкрий кабінет у Telegram або увійди з браузера на комп'ютері.
+    Посилання для входу одноразове й діє {$minutes} хв. Нікому його не пересилай!
+web-unavailable = Вебкабінет поки недоступний.
 
 # MENU SETTINGS
 

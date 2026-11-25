@@ -219,8 +219,16 @@ button-close = Close
 button-show-commands = Bot commands
 button-add-bot = Add bot to chat
 button-plz-donate = Donate 💸🫰🏻
+button-web-open = 🌻 Open dashboard
+button-web-login = 💻 Sign in from browser
 button-change-language-menu = Change language 🗣🌏
 
+
+web-login = 🌻 Sunflower web dashboard
+
+    Open the dashboard in Telegram or sign in from a desktop browser.
+    The login link is single-use and expires in {$minutes} min. Do not share it with anyone!
+web-unavailable = The web dashboard is not available yet.
 
 # MENU SETTINGS
 
