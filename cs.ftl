@@ -23,6 +23,8 @@ start = 🌻 Bot Slunečnice | Statistiky – nejpohodlnější způsob, jak sle
 help = 🌻Bot statistik Slunečnice.
     <b>Zjistěte statistiky a aktivitu ve vašem chatu:</b>
 
+    🌻 <b>Aplikace</b>: podrobné statistiky chatů a profilů, pozadí a barvy grafů, nastavení chatu — tlačítko níže nebo /web.
+
     📊 <b>Statistiky | /stats</b>: statistika včera, dnes, týden, měsíc, rok, podle data (např. <code>/stats 2024.01.01</code> nebo <code>/stats 2024.01.01 2024.06.01</code>).
 
     📈 <b>/i | !я</b>: zobrazit svou statistiku.
@@ -285,3 +287,11 @@ error-comamnd-once-per-day = Tento příkaz je dostupný jednou denně.
 promo-chart-animation = K dispozici je nastavení GIFu na pozadí!
 
 promo-chart-bg = Změnit pozadí zdarma - /setmybg
+
+# MINI APP BUTTONS
+
+button-web-open = 🌻 Otevřít aplikaci
+button-details = 📊 Podrobnosti
+button-chart-settings = 🎨 Upravit graf
+button-chat-settings = ⚙️ Nastavení chatu
+chat-settings-webapp = ⚙️ Nastavení chatu jsou teď v aplikaci: otevři je tlačítkem níže.

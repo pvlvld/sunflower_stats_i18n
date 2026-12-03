@@ -24,6 +24,8 @@ start = 🌻 Sunflower Stats – najwygodniejszy sposób na śledzenie aktywnoś
 help = 🌻Sunflower Stats.
     <b>Sprawdź Statystyka i aktywność na swoim czacie:</b>
 
+    🌻 <b>Aplikacja</b>: szczegółowe statystyki czatów i profili, tła i kolory wykresów, ustawienia czatu — przycisk poniżej lub /web.
+
     📊 <b>stats | /stats</b>: Statystyka za wczoraj, dzień, tydzień, miesiąc, rok, według daty (np. <code>/stats 2024.01.01</code> lub <code>/stats 2024.01.01 2024.06.01</code>).
 
     📈 <b>/i</b>: zobacz swoje Statystyka.
@@ -286,3 +288,11 @@ error-comamnd-once-per-day = Ta komenda jest dostępna raz na dobę.
 promo-chart-animation = Ustaw GIF jako tło!
 
 promo-chart-bg = Zmień tło za darmo – /setmybg
+
+# MINI APP BUTTONS
+
+button-web-open = 🌻 Otwórz aplikację
+button-details = 📊 Szczegóły
+button-chart-settings = 🎨 Dostosuj wykres
+button-chat-settings = ⚙️ Ustawienia czatu
+chat-settings-webapp = ⚙️ Ustawienia czatu są teraz w aplikacji: otwórz je przyciskiem poniżej.

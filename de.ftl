@@ -21,6 +21,8 @@ start = 🌻 Sunflower | Statistik – der bequemste Weg, deine Chat-Aktivität 
 help = 🌻Sunflower Statistik-Bot.
     <b>Überprüfe die Statistik und Aktivität in deinem Chat:</b>
 
+    🌻 <b>App</b>: ausführliche Chat- und Profilstatistiken, Hintergründe und Farben der Diagramme, Chat-Einstellungen — Button unten oder /web.
+
     📊 <b>stats | /stats</b>: Statistiken für gestern, heute, die Woche, den Monat, das Jahr oder ein bestimmtes Datum (z.B. <code>/stats 2024.01.01</code> oder <code>/stats 2024.01.01 2024.06.01</code>).
 
     📈 <b>/i</b>: Deine eigenen Statistiken anzeigen.
@@ -286,3 +288,11 @@ error-comamnd-once-per-day = Dieser Befehl ist nur einmal pro Tag verfügbar.
 promo-chart-animation = Ein GIF als Hintergrund festlegen!
 
 promo-chart-bg = Hintergrund kostenlos ändern – /setmybg
+
+# MINI APP BUTTONS
+
+button-web-open = 🌻 App öffnen
+button-details = 📊 Mehr Details
+button-chart-settings = 🎨 Diagramm anpassen
+button-chat-settings = ⚙️ Chat-Einstellungen
+chat-settings-webapp = ⚙️ Die Chat-Einstellungen sind jetzt in der App: öffne sie mit dem Button unten.
