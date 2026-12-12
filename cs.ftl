@@ -43,9 +43,9 @@ help = 🌻Bot statistik Slunečnice.
 
     🏷 <b>/nick | +нік X</b>: nastavit požadovanou přezdívku (místo X). Smazat přezdívku: -нік.
 
-    🧹 <b>!чистка X Y</b>: Například !чистка 7 100 — minimálně 100 zpráv za posledních 7 dní.
+    🧹 <b>/cleanup</b>: odstranit neaktivní členy ve webové aplikaci (jen vlastník).
 
-    🛏 <b>!рест</b>: ochránit osobu před čištěním (podle jména, username nebo v odpovědi).
+    🛏 <b>/rest</b>: ochránit osobu před čištěním (podle jména, username nebo v odpovědi).
 
     🫣 <b>!ссприховати</b>: skrýt osobu ze statistik / resetovat datum prvního objevení (podle jména, username nebo v odpovědi).
 
@@ -193,25 +193,6 @@ history-scan-first-known-msg-older-than-chat = První uložená zpráva ve stati
     Pokud si myslíte, že je to chyba nebo chcete chat přeskenovat, kontaktujte administrátora bota.
 
 
-# CHAT CLEANING
-
-chat-cleanup-usage = Příklad použití:
-    !чистка 7 100
-    7 - počet dní, 100 - minimální počet zpráv za tuto dobu.
-chat-cleanup-already-running = V chatu již probíhá čištění. Zrušte ho nebo zkuste později.
-chat-cleanup-nothing-found = Podle zadaných parametrů bylo nalezeno 0 členů.
-chat-cleanup-text = Nalezeno {$targetMembersCount} členů, kteří za posledních {$targetDaysCount} dní napsali méně než {$targetMessagesCount} zpráv.
-
-chat-cleanup-nor-set-admin = Bot nemá oprávnění jmenovat administrátory.
-    Udělte oprávnění nebo použijte příkaz během čištění.
-chat-cleanup-user-protected-admin = {$name} je admin, nemůže být odstraněn při čištění a nepotřebuje rest.
-chat-cleanup-user-marked-rest = {$name} označen jako rest.
-chat-cleanup-protection-usage = 🛏 <b>!рест</b>: ochránit osobu před čištěním (podle jména, username nebo v odpovědi na zprávu).
-
-    Pokud vyvoláte příkaz před čištěním, bot se pokusí udělat z osoby administrátora bez práv a nastavit mu popisek "rest".
-    Pokud vyvoláte příkaz po příkazu !чистка, bot odstraní osobu ze seznamu.
-
-
 # BUTTONS misc
 
 button-yes = Ano
@@ -268,8 +249,7 @@ bot-command-setchatbg = Změnit pozadí chatu
 bot-command-setmybg = Změnit moje pozadí
 bot-command-lang = Změnit jazyk bota
 bot-command-peakdays = Špičkové dny v historii chatu
-bot-command-streak = Nejdelší série v chatu
-bot-command-vs = Porovnat chaty nebo členy
+bot-command-cleanup = Vyčistit neaktivní členy
 
 # ERRORS
 
@@ -295,3 +275,11 @@ button-details = 📊 Podrobnosti
 button-chart-settings = 🎨 Upravit graf
 button-chat-settings = ⚙️ Nastavení chatu
 chat-settings-webapp = ⚙️ Nastavení chatu jsou teď v aplikaci: otevři je tlačítkem níže.
+button-chat-cleanup = 🧹 Otevřít čištění
+chat-cleanup-webapp = 🧹 Čištění neaktivních je v aplikaci: tlačítkem níže vyber, kdo zůstane a kdo odejde.
+chat-cleanup-rest-usage = 🛏 <b>/rest</b>: ochránit osobu před čištěním. Odpověz na její zprávu nebo přidej jméno, @username či id. Seznam chráněných je v aplikaci.
+chat-cleanup-user-protected = 🛏 {$name} je chráněn(a) před čištěním.
+chat-cleanup-done = 🧹 Čištění dokončeno: odstraněno {$removed}, nepodařilo se {$failed}.
+chat-cleanup-stopped = 🧹 Čištění zastaveno: odstraněno {$removed}, nepodařilo se {$failed}.
+chat-cleanup-no-rights = ⚠️ Čištění zastaveno: bot potřebuje admin právo „Blokovat uživatele“. Předtím odstraněno: {$removed}.
+chat-cleanup-mention = 🧹 Tito členové jsou na seznamu k čištění neaktivních:

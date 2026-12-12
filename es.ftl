@@ -41,9 +41,9 @@ help = 🌻 Bot de estadísticas Girasol.
 
     🏷 <b>/nick | +nick X</b>: establecer un apodo (en lugar de X). Eliminar apodo: -nick.
 
-    🧹 <b>!limpieza X Y</b>: Ej. !limpieza 7 100 — mínimo 100 mensajes en los últimos 7 días.
+    🧹 <b>/cleanup</b>: quitar miembros inactivos en la app web (solo el propietario).
 
-    🛏 <b>!rest</b>: proteger a alguien de la limpieza (por nombre, username o en respuesta).
+    🛏 <b>/rest</b>: proteger a alguien de la limpieza (por nombre, username o en respuesta).
 
     🫣 <b>!ocultar</b>: ocultar a alguien de las estadísticas / reiniciar fecha de primera aparición.
 
@@ -169,7 +169,7 @@ vs-user-block = <b>{$name}</b>
     💬 Mensajes: {$total}
     📅 Últimos 30 días: {$month}
     🌱 En el chat desde: {$since}
-    HISTORY SCANNER
+# HISTORY SCANNER
 
 history-scan-prompt = ¿Escanear el historial para que los mensajes antiguos aparezcan en las estadísticas?
 
@@ -184,20 +184,8 @@ history-scan-cant-start = No se pudo obtener el ID del chat. Asegúrate de que p
 history-scan-finished = ¡Escaneados y añadidos {$count} mensajes con éxito!
 
 history-scan-first-known-msg-older-than-chat = El primer mensaje guardado es más antiguo que el primero disponible. Contacta al admin si crees que es un error.
-    CHAT CLEANING
 
-chat-cleanup-usage = Ejemplo de uso:
-    !limpieza 7 100
-    7 - días, 100 - mensajes mínimos.
-chat-cleanup-already-running = Ya hay una limpieza en curso. Cancélala o espera.
-chat-cleanup-nothing-found = 0 usuarios encontrados con esos parámetros.
-chat-cleanup-text = {$targetMembersCount} usuarios encontrados que escribieron menos de {$targetMessagesCount} mensajes en {$targetDaysCount} días.
 
-chat-cleanup-nor-set-admin = El bot no tiene permiso para nombrar admins.
-chat-cleanup-user-protected-admin = {$name} es admin, no puede ser eliminado y no necesita protección.
-chat-cleanup-user-marked-rest = {$name} marcado como protegido (rest).
-chat-cleanup-protection-usage = 🛏 !rest: proteger a alguien (nombre, username o respuesta).
-    BUTTONS misc
 
 button-yes = Sí
 button-no = No
@@ -207,7 +195,7 @@ button-show-commands = Comandos
 button-add-bot = Añadir bot al chat
 button-plz-donate = Donar 💸🫰🏻
 button-change-language-menu = Cambiar idioma 🗣🌏
-    MENU SETTINGS
+# MENU SETTINGS
 
 settings-menu-donate-alert = ¡Función para donadores! Usa /donate en el chat.
 settings-menu-charts = Gráficos de estadísticas
@@ -215,7 +203,7 @@ settings-menu-chat-bg-for-members = Fondo del chat para usuarios
 settings-menu-stats-cmd-admins-only = Stats solo para admins
 settings-menu-selfdestruct-stats = Autodestrucción de mensajes
 settings-menu-users-link = Enlaces a perfiles
-    TELEGRAM BOT INTERFACE
+# TELEGRAM BOT INTERFACE
 
 bot-name = Girasol | Estadísticas
 bot-about = ¡Tu bot de estadísticas favorito! 😉
@@ -238,15 +226,14 @@ bot-command-setchatbg = Fondo del chat
 bot-command-setmybg = Mi fondo
 bot-command-lang = Cambiar idioma
 bot-command-peakdays = Días pico
-bot-command-streak = Rachas más largas
-bot-command-vs = Comparar chats o miembros
-    ERRORS
+bot-command-cleanup = Limpiar miembros inactivos
+# ERRORS
 
 error-ner-photos = Sin permiso para enviar fotos, gráficos desactivados. Actívalos en /settings tras dar permisos.
 error-smtn-went-wrong-call-admin = Algo salió mal. Avisa al admin.
 error-chat-owner-only = Solo para el dueño del chat.
 error-comamnd-once-per-day = Solo una vez al día.
-    PROMOTIONS
+# PROMOTIONS
 
 promo-chart-animation = Pon un GIF de fondo!
 promo-chart-bg = Cambia el fondo gratis - /setmybg
@@ -258,3 +245,11 @@ button-details = 📊 Más detalles
 button-chart-settings = 🎨 Personalizar gráfico
 button-chat-settings = ⚙️ Ajustes del chat
 chat-settings-webapp = ⚙️ Los ajustes del chat ahora están en la app: ábrelos con el botón de abajo.
+button-chat-cleanup = 🧹 Abrir limpieza
+chat-cleanup-webapp = 🧹 La limpieza de inactivos está en la app: elige con el botón de abajo quién se queda y quién se va.
+chat-cleanup-rest-usage = 🛏 <b>/rest</b>: proteger a alguien de la limpieza. Responde a su mensaje o añade nombre, @username o id. La lista de protegidos está en la app.
+chat-cleanup-user-protected = 🛏 {$name} está protegido de la limpieza.
+chat-cleanup-done = 🧹 Limpieza terminada: {$removed} quitados, {$failed} fallidos.
+chat-cleanup-stopped = 🧹 Limpieza detenida: {$removed} quitados, {$failed} fallidos.
+chat-cleanup-no-rights = ⚠️ Limpieza detenida: el bot necesita el permiso de admin «Bloquear usuarios». Quitados antes: {$removed}.
+chat-cleanup-mention = 🧹 Estos miembros están en la lista de limpieza de inactivos:

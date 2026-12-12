@@ -41,9 +41,9 @@ help = 🌻Sunflower Statistik-Bot.
 
     🏷 <b>/nick X</b>: Deinen gewünschten Spitznamen festlegen (X ersetzen).
 
-    🧹 <b>!cleanup X Y</b>: Zum Beispiel !cleanup 7 100 — mindestens 100 Nachrichten in den letzten 7 Tagen.
+    🧹 <b>/cleanup</b>: inaktive Mitglieder in der Web-App entfernen (nur Eigentümer).
 
-    🛏 <b>!rest</b>: Eine Person vor der Bereinigung schützen (per Name, Benutzername oder Antwort).
+    🛏 <b>/rest</b>: Eine Person vor der Bereinigung schützen (per Name, Benutzername oder Antwort).
 
     🫣 <b>!hide</b>: Eine Person aus der Statistik ausblenden / ihr Erstzulassungsdatum zurücksetzen (per Name, Benutzername oder Antwort).
 
@@ -194,25 +194,6 @@ history-scan-first-known-msg-older-than-chat = Die erste in der Statistik gespei
     Wenn du denkst, dass dies ein Fehler ist oder den Chat erneut scannen möchtest, kontaktiere den Bot-Administrator.
 
 
-# CHAT CLEANING
-
-chat-cleanup-usage = Anwendungsbeispiel:
-    /cleanup 7 100
-    7 - Anzahl der Tage, 100 - Mindestanzahl von Nachrichten in dieser Zeit.
-chat-cleanup-already-running = Die Bereinigung läuft bereits im Chat. Brich sie ab oder versuche es später erneut.
-chat-cleanup-nothing-found = 0 Mitglieder für die angegebenen Parameter gefunden.
-chat-cleanup-text = {$targetMembersCount} Mitglieder gefunden, die in den letzten {$targetDaysCount} Tagen weniger als {$targetMessagesCount} Nachrichten gesendet haben.
-
-chat-cleanup-nor-set-admin = Der Bot hat nicht die Berechtigung, Admins zu ernennen.
-    Erteile die Berechtigung oder nutze den Befehl während der Bereinigung.
-chat-cleanup-user-protected-admin = {$name} ist ein Admin, kann bei der Bereinigung nicht entfernt werden und benötigt keinen Schutz.
-chat-cleanup-user-marked-rest = {$name} als geschützt markiert.
-chat-cleanup-protection-usage = 🛏 <b>!rest</b>: Eine Person vor der Bereinigung schützen (per Name, Benutzername oder Antwort auf eine Nachricht).
-
-    Wenn du den Befehl vor der Bereinigung verwendest, wird der Bot versuchen, die Person zu einem Admin ohne Rechte zu machen und das Label "geschützt" zu setzen.
-    Wenn du den Befehl nach !cleanup verwendest, entfernt der Bot die Person aus der Liste.
-
-
 # BUTTONS misc
 
 button-yes = Ja
@@ -269,8 +250,7 @@ bot-command-setchatbg = Chat-Hintergrund ändern
 bot-command-setmybg = Meinen Hintergrund ändern
 bot-command-lang = Bot-Sprache ändern
 bot-command-peakdays = Spitzentage im Chat-Verlauf
-bot-command-streak = Längste Streaks im Chat
-bot-command-vs = Chats oder Mitglieder vergleichen
+bot-command-cleanup = Inaktive Mitglieder entfernen
 
 # ERRORS
 
@@ -296,3 +276,11 @@ button-details = 📊 Mehr Details
 button-chart-settings = 🎨 Diagramm anpassen
 button-chat-settings = ⚙️ Chat-Einstellungen
 chat-settings-webapp = ⚙️ Die Chat-Einstellungen sind jetzt in der App: öffne sie mit dem Button unten.
+button-chat-cleanup = 🧹 Bereinigung öffnen
+chat-cleanup-webapp = 🧹 Die Bereinigung inaktiver Mitglieder ist in der App: Wähle über den Button unten, wer bleibt und wer geht.
+chat-cleanup-rest-usage = 🛏 <b>/rest</b>: Eine Person vor der Bereinigung schützen. Antworte auf ihre Nachricht oder gib Name, @Benutzername oder ID an. Die geschützte Liste ist in der App.
+chat-cleanup-user-protected = 🛏 {$name} ist vor der Bereinigung geschützt.
+chat-cleanup-done = 🧹 Bereinigung abgeschlossen: {$removed} entfernt, {$failed} fehlgeschlagen.
+chat-cleanup-stopped = 🧹 Bereinigung gestoppt: {$removed} entfernt, {$failed} fehlgeschlagen.
+chat-cleanup-no-rights = ⚠️ Bereinigung gestoppt: Der Bot braucht das Admin-Recht „Nutzer sperren“. Bis dahin entfernt: {$removed}.
+chat-cleanup-mention = 🧹 Diese Mitglieder stehen auf der Liste der Inaktiven-Bereinigung:

@@ -44,9 +44,9 @@ help = 🌻Sunflower Stats.
 
     🏷 <b>/nick X</b>: ustaw preferowany nick (zamień X)
 
-    🧹 <b>!cleanup X Y</b>: Np. !cleanup 7 100 — co najmniej 100 wiadomości w ostatnich 7 dniach.
+    🧹 <b>/cleanup</b>: usuń nieaktywnych członków w aplikacji webowej (tylko właściciel).
 
-    🛏 <b>!rest</b>: chroń osobę przed czyszczeniem (po nazwie, nicku lub w odpowiedzi).
+    🛏 <b>/rest</b>: chroń osobę przed czyszczeniem (po nazwie, nicku lub w odpowiedzi).
 
     🫣 <b>!hide</b>: ukryj osobę ze statystyk / zresetuj datę pierwszego pojawienia się (po nazwie, nicku lub w odpowiedzi).
 
@@ -194,26 +194,7 @@ history-scan-first-known-msg-older-than-chat = Pierwsza zapisana wiadomość w s
     Jeśli uważasz, że to błąd lub chcesz ponownie przeskanować czat, skontaktuj się z administratorem bota.
 
 
-### CHAT CLEANING ###
-
-chat-cleanup-usage = Przykład użycia:
-    /cleanup 7 100
-    7 - liczba dni, 100 - minimalna liczba wiadomości w tym czasie.
-chat-cleanup-already-running = Czyszczenie jest już uruchomione na czacie. Anuluj je lub spróbuj ponownie później.
-chat-cleanup-nothing-found = 0 członków znalezionych dla podanych parametrów.
-chat-cleanup-text = Znaleziono {$targetMembersCount} członków, którzy wysłali mniej niż {$targetMessagesCount} wiadomości w ciągu ostatnich {$targetDaysCount} dni.
-
-chat-cleanup-nor-set-admin = Bot nie ma uprawnień do nadawania adminów.
-    Przyznaj uprawnienia lub użyj komendy podczas czyszczenia.
-chat-cleanup-user-protected-admin = {$name} jest adminem, nie można go usunąć podczas czyszczenia i nie potrzebuje ochrony.
-chat-cleanup-user-marked-rest = {$name} oznaczony jako chroniony.
-chat-cleanup-protection-usage = 🛏 <b>!rest</b>: chroń osobę przed czyszczeniem (po nazwie, nicku lub w odpowiedzi na wiadomość).
-
-    Jeśli użyjesz komendy przed czyszczeniem, bot spróbuje nadać osobie uprawnienia admina bez praw i ustawić etykietę "chroniony".
-    Jeśli użyjesz komendy po !cleanup, bot usunie osobę z listy.
-
-
-### BUTTONY różne ###
+##### BUTTONY różne ###
 
 button-yes = Tak
 button-no = Nie
@@ -269,8 +250,7 @@ bot-command-setchatbg = Zmień tło czatu
 bot-command-setmybg = Zmień moje tło
 bot-command-lang = Zmień język bota
 bot-command-peakdays = Szczytowe dni w historii czatu
-bot-command-streak = Najdłuższe serie w czacie
-bot-command-vs = Porównaj czaty lub członków
+bot-command-cleanup = Usuń nieaktywnych członków
 
 ### BŁĘDY ###
 
@@ -296,3 +276,11 @@ button-details = 📊 Szczegóły
 button-chart-settings = 🎨 Dostosuj wykres
 button-chat-settings = ⚙️ Ustawienia czatu
 chat-settings-webapp = ⚙️ Ustawienia czatu są teraz w aplikacji: otwórz je przyciskiem poniżej.
+button-chat-cleanup = 🧹 Otwórz czyszczenie
+chat-cleanup-webapp = 🧹 Czyszczenie nieaktywnych jest w aplikacji: przyciskiem poniżej wybierz, kto zostaje, a kto odchodzi.
+chat-cleanup-rest-usage = 🛏 <b>/rest</b>: chroń osobę przed czyszczeniem. Odpowiedz na jej wiadomość albo dodaj nazwę, @nick lub id. Lista chronionych jest w aplikacji.
+chat-cleanup-user-protected = 🛏 {$name} jest chroniony(-a) przed czyszczeniem.
+chat-cleanup-done = 🧹 Czyszczenie zakończone: usunięto {$removed}, nie udało się {$failed}.
+chat-cleanup-stopped = 🧹 Czyszczenie zatrzymane: usunięto {$removed}, nie udało się {$failed}.
+chat-cleanup-no-rights = ⚠️ Czyszczenie zatrzymane: bot potrzebuje uprawnienia admina „Blokowanie użytkowników”. Usunięto wcześniej: {$removed}.
+chat-cleanup-mention = 🧹 Ci członkowie są na liście czyszczenia nieaktywnych:

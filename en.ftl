@@ -42,9 +42,9 @@ help = 🌻Sunflower Statistics Bot.
 
     🏷 <b>/nick X</b>: set your preferred nickname (replace X)
 
-    🧹 <b>!cleanup X Y</b>: For example, !cleanup 7 100 — at least 100 messages in the last 7 days.
+    🧹 <b>/cleanup</b>: remove inactive members in the web app (owner only).
 
-    🛏 <b>!rest</b>: protect a person from cleanup (by name, username, or reply).
+    🛏 <b>/rest</b>: protect a person from cleanup (by name, username, or reply).
 
     🫣 <b>!hide</b>: hide a person from statistics / reset their first seen date (by name, username, or reply).
 
@@ -193,25 +193,6 @@ history-scan-first-known-msg-older-than-chat = The first saved message in statis
     If you think this is a mistake or want to rescan the chat, contact the bot administrator.
 
 
-# CHAT CLEANING
-
-chat-cleanup-usage = Usage example:
-    /cleanup 7 100
-    7 - number of days, 100 - minimum number of messages in that time.
-chat-cleanup-already-running = Cleanup is already running in the chat. Cancel it or try again later.
-chat-cleanup-nothing-found = 0 members found for the specified parameters.
-chat-cleanup-text = Found {$targetMembersCount} members who sent less than {$targetMessagesCount} messages in the last {$targetDaysCount} days.
-
-chat-cleanup-nor-set-admin = The bot does not have permission to assign admins.
-    Grant permission or use the command during cleanup.
-chat-cleanup-user-protected-admin = {$name} is an admin, cannot be removed during cleanup and does not need rest.
-chat-cleanup-user-marked-rest = {$name} marked as rest.
-chat-cleanup-protection-usage = 🛏 <b>!rest</b>: protect a person from cleanup (by name, username, or reply to a message).
-
-    If you use the command before cleanup, the bot will try to make the person an admin without rights and set the label "rest".
-    If you use the command after !cleanup, the bot will remove the person from the list.
-
-
 # BUTTONS misc
 
 button-yes = Yes
@@ -260,13 +241,13 @@ bot-about = Your favorite stats bot! 😉
 bot-description = Your favorite statistics bot! 😉
 
 bot-command-about = About bot
-bot-command-help = Bot commands and features
+bot-command-help = Commands and features
 bot-command-donate = Support the bot
 bot-command-i = My statistics
 bot-command-you = User statistics
 bot-command-stats = Chat statistics
 bot-command-statsall = All-time chat statistics
-bot-command-settings = Bot settings
+bot-command-settings = Settings
 bot-command-tchats = Chat ranking
 bot-command-w = Weekly statistics
 bot-command-m = Monthly statistics
@@ -276,8 +257,7 @@ bot-command-setchatbg = Change chat background
 bot-command-setmybg = Change my background
 bot-command-lang = Change bot language
 bot-command-peakdays = Peak days in chat history
-bot-command-streak = Longest chat streaks
-bot-command-vs = Compare chats or members
+bot-command-cleanup = Clean up inactive members
 
 # ERRORS
 
@@ -302,3 +282,11 @@ button-details = 📊 More details
 button-chart-settings = 🎨 Customize chart
 button-chat-settings = ⚙️ Chat settings
 chat-settings-webapp = ⚙️ Chat settings now live in the app: open them with the button below.
+button-chat-cleanup = 🧹 Open cleanup
+chat-cleanup-webapp = 🧹 Cleanup of inactive members is in the app: pick who stays and who goes with the button below.
+chat-cleanup-rest-usage = 🛏 <b>/rest</b>: protect a person from cleanup. Reply to their message or add a name, @username or id. The protected list is in the app.
+chat-cleanup-user-protected = 🛏 {$name} is protected from cleanup.
+chat-cleanup-done = 🧹 Cleanup finished: {$removed} removed, {$failed} failed.
+chat-cleanup-stopped = 🧹 Cleanup stopped: {$removed} removed, {$failed} failed.
+chat-cleanup-no-rights = ⚠️ Cleanup stopped: the bot needs the "Ban users" admin right. Removed before that: {$removed}.
+chat-cleanup-mention = 🧹 These members are on the list for the inactive cleanup:
