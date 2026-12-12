@@ -68,7 +68,7 @@ user-not-found = ❌ Пухнастика або котика не знайде�
 
 active-del-success = ✅ Успішно видалено {$name} з Активчика та приховано зі Нявстистики.
 
-only_private_cmd = Ця команда працює лише в <a href="https://t.me/soniashnyk_statistics_bot?text={$command}">особистих повідомленнях з Сонявшник Нявстистикою.</a>
+only_private_cmd = Ця команда працює лише в <a href="https://t.me/SunStatsApp?text={$command}">особистих повідомленнях з Сонявшник Нявстистикою.</a>
 
 chart-bg-change-success = 💅🏻 Фон успішно оновлено ^^!
 
@@ -279,6 +279,12 @@ promo-chart-bg = Змінити фон безкоштовно - /setmybg
 # MINI APP BUTTONS
 
 button-web-open = 🌻 Відкрити кабінет, мяу
+button-web-login = 💻 Увійти в браузері, мяу
+web-login = 🌻 Вебкабінет Соняшника
+
+    Відкрий кабінет у Telegram або зайди лапкою з браузера на комп'ютері.
+    Посилання для входу одноразове й діє {$minutes} хв. Нікому його не пересилай, навіть котикам!
+web-unavailable = Вебкабінет поки дрімає.
 button-details = 📊 Детальніше, мур
 button-chart-settings = 🎨 Налаштувати графік, мяу
 button-chat-settings = ⚙️ Налаштування чатику
@@ -291,3 +297,4 @@ chat-cleanup-done = 🧹 Чистку закінчено: видалено {$rem
 chat-cleanup-stopped = 🧹 Чистку зупинено: видалено {$removed}, не вдалося {$failed}.
 chat-cleanup-no-rights = ⚠️ Чистку зупинено: мені потрібне право адміна «Блокувати користувачів». Встиг видалити: {$removed}.
 chat-cleanup-mention = 🧹 Ці котики в списку на чистку сонь:
+chart-color-webapp = 🎨 Колір графіка й шрифту тепер обирається в застосунку, одразу на живому прев'ю, мур.

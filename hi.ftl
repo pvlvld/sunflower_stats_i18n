@@ -69,7 +69,7 @@ user-not-found = ❌ उपयोगकर्ता नहीं मिला।
 
 active-del-success = ✅ {$name} को सक्रिय सूची से सफलतापूर्वक हटा दिया गया और सांख्यिकी से छिपा दिया गया।
 
-only_private_cmd = यह कमांड केवल <a href="[https://t.me/soniashnyk_statistics_bot?text=](https://t.me/soniashnyk_statistics_bot?text=){$command}">बोट के साथ निजी संदेशों में काम करती है।</a>
+only_private_cmd = यह कमांड केवल <a href="[https://t.me/SunStatsApp?text=](https://t.me/SunStatsApp?text=){$command}">बोट के साथ निजी संदेशों में काम करती है।</a>
 
 chart-bg-change-success = 💅🏻 बैकग्राउंड सफलतापूर्वक अपडेट किया गया!
 
@@ -276,6 +276,12 @@ promo-chart-bg = मुफ्त में बैकग्राउंड बद
 # MINI APP BUTTONS
 
 button-web-open = 🌻 ऐप खोलें
+button-web-login = 💻 ब्राउज़र से साइन इन करें
+web-login = 🌻 Sunflower वेब ऐप
+
+    ऐप को Telegram में खोलें या कंप्यूटर के ब्राउज़र से साइन इन करें।
+    लॉगिन लिंक एक बार ही काम करता है और {$minutes} मिनट में समाप्त हो जाता है। इसे किसी से साझा न करें!
+web-unavailable = वेब ऐप अभी उपलब्ध नहीं है।
 button-details = 📊 और जानकारी
 button-chart-settings = 🎨 चार्ट बदलें
 button-chat-settings = ⚙️ चैट सेटिंग्स
@@ -288,3 +294,4 @@ chat-cleanup-done = 🧹 सफ़ाई पूरी: {$removed} हटाए �
 chat-cleanup-stopped = 🧹 सफ़ाई रोकी गई: {$removed} हटाए गए, {$failed} विफल।
 chat-cleanup-no-rights = ⚠️ सफ़ाई रोकी गई: बोट को "Ban users" एडमिन अधिकार चाहिए। उससे पहले हटाए गए: {$removed}।
 chat-cleanup-mention = 🧹 ये सदस्य निष्क्रिय सफ़ाई की सूची में हैं:
+chart-color-webapp = 🎨 चार्ट और फ़ॉन्ट का रंग अब ऐप में, लाइव प्रीव्यू के साथ चुना जाता है।

@@ -65,7 +65,7 @@ user-not-found = ❌ Usuario no encontrado.
 
 active-del-success = ✅ Se ha eliminado a {$name} de los activos y se ha ocultado de las estadísticas.
 
-only_private_cmd = Este comando solo funciona en mensajes privados con el bot.
+only_private_cmd = Este comando solo funciona en <a href="https://t.me/SunStatsApp?text={$command}">mensajes privados con el bot.</a>
 
 chart-bg-change-success = 💅🏻 ¡Fondo actualizado con éxito!
 
@@ -248,6 +248,12 @@ promo-chart-bg = Cambia el fondo gratis - /setmybg
 # MINI APP BUTTONS
 
 button-web-open = 🌻 Abrir la app
+button-web-login = 💻 Entrar desde el navegador
+web-login = 🌻 App web de Sunflower
+
+    Abre la app en Telegram o entra desde un navegador en el ordenador.
+    El enlace de acceso es de un solo uso y caduca en {$minutes} min. ¡No lo compartas con nadie!
+web-unavailable = La app web aún no está disponible.
 button-details = 📊 Más detalles
 button-chart-settings = 🎨 Personalizar gráfico
 button-chat-settings = ⚙️ Ajustes del chat
@@ -260,3 +266,4 @@ chat-cleanup-done = 🧹 Limpieza terminada: {$removed} quitados, {$failed} fall
 chat-cleanup-stopped = 🧹 Limpieza detenida: {$removed} quitados, {$failed} fallidos.
 chat-cleanup-no-rights = ⚠️ Limpieza detenida: el bot necesita el permiso de admin «Bloquear usuarios». Quitados antes: {$removed}.
 chat-cleanup-mention = 🧹 Estos miembros están en la lista de limpieza de inactivos:
+chart-color-webapp = 🎨 El color del gráfico y de la fuente ahora se elige en la app, con vista previa en vivo.

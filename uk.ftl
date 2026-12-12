@@ -67,7 +67,7 @@ user-not-found = ❌ Користувача не знайдено.
 
 active-del-success = ✅ Успішно видалено {$name} з активу та приховано зі статистики.
 
-only_private_cmd = Ця команда працює лише в <a href="https://t.me/soniashnyk_statistics_bot?text={$command}">особистих повідомленнях з ботом.</a>
+only_private_cmd = Ця команда працює лише в <a href="https://t.me/SunStatsApp?text={$command}">особистих повідомленнях з ботом.</a>
 
 chart-bg-change-success = 💅🏻 Фон успішно оновлено!
 

@@ -67,7 +67,7 @@ user-not-found = ❌ Uživatel nenalezen.
 
 active-del-success = ✅ Úspěšně odstraněn {$name} z aktivity a skryt ze statistik.
 
-only_private_cmd = Tento příkaz funguje pouze v <a href="https://t.me/soniashnyk_statistics_bot?text={$command}">soukromých zprávách s botem.</a>
+only_private_cmd = Tento příkaz funguje pouze v <a href="https://t.me/SunStatsApp?text={$command}">soukromých zprávách s botem.</a>
 
 chart-bg-change-success = 💅🏻 Pozadí úspěšně aktualizováno!
 
@@ -278,6 +278,12 @@ promo-chart-bg = Změnit pozadí zdarma - /setmybg
 # MINI APP BUTTONS
 
 button-web-open = 🌻 Otevřít aplikaci
+button-web-login = 💻 Přihlásit se v prohlížeči
+web-login = 🌻 Webová aplikace Sunflower
+
+    Otevři aplikaci v Telegramu nebo se přihlas z prohlížeče na počítači.
+    Odkaz pro přihlášení je jednorázový a platí {$minutes} min. Nikomu ho neposílej!
+web-unavailable = Webová aplikace zatím není dostupná.
 button-details = 📊 Podrobnosti
 button-chart-settings = 🎨 Upravit graf
 button-chat-settings = ⚙️ Nastavení chatu
@@ -290,3 +296,4 @@ chat-cleanup-done = 🧹 Čištění dokončeno: odstraněno {$removed}, nepoda�
 chat-cleanup-stopped = 🧹 Čištění zastaveno: odstraněno {$removed}, nepodařilo se {$failed}.
 chat-cleanup-no-rights = ⚠️ Čištění zastaveno: bot potřebuje admin právo „Blokovat uživatele“. Předtím odstraněno: {$removed}.
 chat-cleanup-mention = 🧹 Tito členové jsou na seznamu k čištění neaktivních:
+chart-color-webapp = 🎨 Barvu grafu a písma teď vybíráš v aplikaci, rovnou na živém náhledu.
