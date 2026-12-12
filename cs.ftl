@@ -191,6 +191,13 @@ history-scan-finished = Úspěšně naskenováno a přidáno do statistik {$coun
 
 history-scan-first-known-msg-older-than-chat = První uložená zpráva ve statistikách je starší než první dostupná v chatu.
     Pokud si myslíte, že je to chyba nebo chcete chat přeskenovat, kontaktujte administrátora bota.
+history-scan-need-admin = Pro import historie chatu mě udělejte správcem s právem zvát uživatele a pošlete /rescan.
+history-scan-hidden = Historie chatu je pro nové členy skrytá, takže skener nevidí starší zprávy. Otevřete nastavení chatu → Historie chatu pro nové členy → Viditelná a pošlete /rescan. Po importu ji můžete znovu skrýt.
+history-scan-nothing-older = Není co importovat: statistiky už začínají první dostupnou zprávou v chatu.
+history-scan-kicked = Skener byl během importu z chatu odstraněn, často antispamovým nebo captcha botem. Pusťte ho dovnitř nebo toho bota pozastavte a zkuste to znovu.
+history-scan-unavailable = Import historie je dočasně nedostupný. Zkuste to prosím později.
+history-scan-queued = Import historie je ve frontě. Výsledek napíšu sem.
+history-rescan-cooldown = Chat už byl znovu naskenován {$date}. Počkejte prosím týden.
 
 
 # BUTTONS misc

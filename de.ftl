@@ -192,6 +192,13 @@ history-scan-finished = Erfolgreich gescannt und {$count} Nachrichten zur Statis
 
 history-scan-first-known-msg-older-than-chat = Die erste in der Statistik gespeicherte Nachricht ist älter als die erste verfügbare Nachricht im Chat.
     Wenn du denkst, dass dies ein Fehler ist oder den Chat erneut scannen möchtest, kontaktiere den Bot-Administrator.
+history-scan-need-admin = Um den Chatverlauf zu importieren, mach mich zum Admin mit dem Recht, Nutzer einzuladen, und sende dann /rescan.
+history-scan-hidden = Der Chatverlauf ist für neue Mitglieder verborgen, daher sieht der Scanner keine älteren Nachrichten. Öffne die Chat-Einstellungen → Chatverlauf für neue Mitglieder → Sichtbar und sende dann /rescan. Nach dem Import kannst du ihn wieder verbergen.
+history-scan-nothing-older = Nichts Älteres zu importieren: Die Statistik beginnt bereits mit der ersten verfügbaren Nachricht im Chat.
+history-scan-kicked = Der Scanner wurde während des Imports aus dem Chat entfernt, oft von einem Antispam- oder Captcha-Bot. Lass ihn rein oder pausiere diesen Bot und versuche es erneut.
+history-scan-unavailable = Der Verlaufsimport ist vorübergehend nicht verfügbar. Bitte versuche es später erneut.
+history-scan-queued = Verlaufsimport in der Warteschlange. Ich poste das Ergebnis hier.
+history-rescan-cooldown = Der Chat wurde bereits am {$date} neu gescannt. Bitte warte eine Woche.
 
 
 # BUTTONS misc

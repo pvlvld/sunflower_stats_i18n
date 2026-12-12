@@ -192,6 +192,13 @@ history-scan-finished = Pomyślnie przeskanowano i dodano {$count} wiadomości d
 
 history-scan-first-known-msg-older-than-chat = Pierwsza zapisana wiadomość w statystykach jest starsza niż pierwsza dostępna na czacie.
     Jeśli uważasz, że to błąd lub chcesz ponownie przeskanować czat, skontaktuj się z administratorem bota.
+history-scan-need-admin = Aby zaimportować historię czatu, zrób mnie administratorem z prawem zapraszania użytkowników, a potem wyślij /rescan.
+history-scan-hidden = Historia czatu jest ukryta przed nowymi członkami, więc skaner nie widzi starszych wiadomości. Otwórz ustawienia czatu → Historia czatu dla nowych członków → Widoczna, a potem wyślij /rescan. Po imporcie możesz ją znowu ukryć.
+history-scan-nothing-older = Nie ma nic starszego do zaimportowania: statystyki zaczynają się już od pierwszej dostępnej wiadomości w czacie.
+history-scan-kicked = Skaner został usunięty z czatu podczas importu, często przez bota antyspamowego lub captcha. Wpuść go albo wstrzymaj tego bota i spróbuj ponownie.
+history-scan-unavailable = Import historii jest chwilowo niedostępny. Spróbuj później.
+history-scan-queued = Import historii w kolejce. Wynik napiszę tutaj.
+history-rescan-cooldown = Czat był już ponownie skanowany {$date}. Poczekaj tydzień.
 
 
 ##### BUTTONY różne ###

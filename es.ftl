@@ -184,6 +184,13 @@ history-scan-cant-start = No se pudo obtener el ID del chat. Asegúrate de que p
 history-scan-finished = ¡Escaneados y añadidos {$count} mensajes con éxito!
 
 history-scan-first-known-msg-older-than-chat = El primer mensaje guardado es más antiguo que el primero disponible. Contacta al admin si crees que es un error.
+history-scan-need-admin = Para importar el historial del chat, hazme administrador con permiso para invitar usuarios y luego envía /rescan.
+history-scan-hidden = El historial del chat está oculto para los nuevos miembros, así que el escáner no puede ver mensajes antiguos. Abre los ajustes del chat → Historial del chat para nuevos miembros → Visible y luego envía /rescan. Puedes volver a ocultarlo cuando termine la importación.
+history-scan-nothing-older = No hay nada más antiguo que importar: las estadísticas ya empiezan desde el primer mensaje disponible en el chat.
+history-scan-kicked = El escáner fue expulsado del chat durante la importación, a menudo por un bot antispam o de captcha. Déjalo entrar o pausa ese bot y vuelve a intentarlo.
+history-scan-unavailable = La importación del historial no está disponible temporalmente. Inténtalo más tarde.
+history-scan-queued = Importación del historial en cola. Publicaré el resultado aquí.
+history-rescan-cooldown = El chat ya se volvió a escanear el {$date}. Espera una semana, por favor.
 
 
 
