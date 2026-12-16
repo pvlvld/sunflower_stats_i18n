@@ -239,6 +239,7 @@ bot-about = Dein Lieblings-Statistik-Bot! 😉
     Kanal: @soniashnyk
 
 bot-description = Dein Lieblings-Statistik-Bot! 😉
+    https://sunstats.app/en/
 
 bot-command-about = Über den Bot
 bot-command-help = Bot-Befehle und Funktionen

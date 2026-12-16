@@ -246,6 +246,7 @@ bot-about = Your favorite stats bot! 😉
     Channel: @soniashnyk
 
 bot-description = Your favorite statistics bot! 😉
+    https://sunstats.app/en/
 
 bot-command-about = About bot
 bot-command-help = Commands and features

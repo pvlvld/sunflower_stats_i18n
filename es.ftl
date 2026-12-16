@@ -215,6 +215,7 @@ settings-menu-users-link = Enlaces a perfiles
 bot-name = Girasol | Estadísticas
 bot-about = ¡Tu bot de estadísticas favorito! 😉
 bot-description = ¡Tu bot de estadísticas favorito! 😉
+    https://sunstats.app/en/
 
 bot-command-about = Sobre el bot
 bot-command-help = Ayuda y funciones

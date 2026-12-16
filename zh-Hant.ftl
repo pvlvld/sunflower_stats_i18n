@@ -246,6 +246,7 @@ bot-about = 你最喜歡的統計機器人！😉
     頻道：@soniashnyk
 
 bot-description = 你最喜歡的統計機器人！😉
+    https://sunstats.app/zh-Hant/
 
 bot-command-about = 關於機器人
 bot-command-help = 指令與功能

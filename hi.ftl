@@ -235,6 +235,7 @@ bot-about = आपका पसंदीदा सांख्यिकी ब�
     चैनल: @soniashnyk
 
 bot-description = आपका पसंदीदा सांख्यिकी बोट! 😉
+    https://sunstats.app/en/
 
 bot-command-about = बोट के बारे में
 bot-command-help = बोट की कमांड और सुविधाएँ

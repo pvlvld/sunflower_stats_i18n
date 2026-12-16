@@ -239,6 +239,7 @@ bot-about = Твій улюблений Пухнастик Нявстистик�
     Канал: @soniashnyk
 
 bot-description = Твій улюблений Пухнастик Нявстистики! 😉
+    https://sunstats.app/
 
 bot-command-about = Про мене
 bot-command-help = Команди та мої функції

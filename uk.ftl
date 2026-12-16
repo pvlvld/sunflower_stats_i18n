@@ -246,6 +246,7 @@ bot-about = Твій улюблений бот статистики! 😉
     Канал: @soniashnyk
 
 bot-description = Твій улюблений бот статистики! 😉
+    https://sunstats.app/
 
 bot-command-about = Про бота
 bot-command-help = Команди та функції бота

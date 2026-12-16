@@ -246,6 +246,7 @@ bot-about = 你最喜欢的统计机器人！😉
     频道：@soniashnyk
 
 bot-description = 你最喜欢的统计机器人！😉
+    https://sunstats.app/zh-Hans/
 
 bot-command-about = 关于机器人
 bot-command-help = 指令与功能

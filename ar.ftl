@@ -246,6 +246,7 @@ bot-about = بوت الإحصائيات المفضّل لديك! 😉
     القناة: @soniashnyk
 
 bot-description = بوت الإحصائيات المفضّل لديك! 😉
+    https://sunstats.app/ar/
 
 bot-command-about = حول البوت
 bot-command-help = الأوامر والميزات
