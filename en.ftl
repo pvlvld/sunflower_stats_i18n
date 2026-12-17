@@ -299,3 +299,30 @@ chat-cleanup-stopped = 🧹 Cleanup stopped: {$removed} removed, {$failed} faile
 chat-cleanup-no-rights = ⚠️ Cleanup stopped: the bot needs the "Ban users" admin right. Removed before that: {$removed}.
 chat-cleanup-mention = 🧹 These members are on the list for the inactive cleanup:
 chart-color-webapp = 🎨 Chart and font colors are now picked in the app, right on a live preview.
+
+# Group welcome (on joining a group) and the history import time estimate
+welcome-group =
+    🌻 Sunflower is in the chat — already tracking activity (message text is never stored).
+
+    • /stats — chat statistics & chart
+    • /i — your personal statistics
+    • /help — commands and features
+    • /about — about the bot
+welcome-import-started = 📥 History import has started — /stats will soon include older messages too.
+welcome-import-offer = 📥 I can import older messages so charts and leaderboards appear right away (requires permission to invite users so the scanner can join). Estimated time: {$eta}.
+button-welcome-app = 📊 Dashboard
+button-welcome-language = 🌐 Language: {$language}
+button-welcome-import = 📥 Import history
+button-back = ← Back
+error-chat-admin-only = Chat admins only.
+history-scan-queued-eta = History import queued, est. {$eta}. I'll post the result here.
+scan-eta-queue = Chats ahead in the queue: {$count}.
+scan-eta-under-min = < 1 min
+scan-eta-minutes = ~{$min}–{$max} min
+scan-eta-hours = ~{$min}–{$max} h
+history-scan-need-admin-retry = To import the chat history, make me an admin with the right to invite users, then tap “{ button-welcome-import }” again.
+history-scan-hidden-retry = Chat history is hidden from new members, so the scanner can't see older messages. Open the chat settings → Chat history for new members → Visible, then tap “{ button-welcome-import }” again. You can hide it again once the import is done.
+history-rescan-confirm =
+    Re-read the chat history?
+
+    The scanner reads the whole history and fills in what's missing: a day where it finds more messages than the statistics have gets updated. Existing statistics never go down.

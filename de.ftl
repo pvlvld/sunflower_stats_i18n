@@ -299,3 +299,30 @@ chat-cleanup-stopped = 🧹 Bereinigung gestoppt: {$removed} entfernt, {$failed}
 chat-cleanup-no-rights = ⚠️ Bereinigung gestoppt: Der Bot braucht das Admin-Recht „Nutzer sperren“. Bis dahin entfernt: {$removed}.
 chat-cleanup-mention = 🧹 Diese Mitglieder stehen auf der Liste der Inaktiven-Bereinigung:
 chart-color-webapp = 🎨 Diagramm- und Schriftfarbe wählst du jetzt in der App, direkt mit Live-Vorschau.
+
+# Group welcome (on joining a group) and the history import time estimate
+welcome-group =
+    🌻 Sunflower ist im Chat — zähle bereits die Aktivität (Nachrichtentexte speichere ich nicht).
+
+    • /stats — Chat-Statistik & Diagramm
+    • /i — deine persönliche Statistik
+    • /help — Befehle und Funktionen
+    • /about — über den Bot
+welcome-import-started = 📥 Der Verlaufsimport läuft bereits — /stats zeigt bald auch ältere Nachrichten.
+welcome-import-offer = 📥 Ich kann ältere Nachrichten importieren, damit Diagramme und Ranglisten sofort erscheinen (dafür brauche ich das Recht, Nutzer einzuladen, damit der Scanner beitreten kann). Geschätzte Zeit: {$eta}.
+button-welcome-app = 📊 App
+button-welcome-language = 🌐 Sprache: {$language}
+button-welcome-import = 📥 Verlauf importieren
+button-back = ← Zurück
+error-chat-admin-only = Nur für Chat-Admins.
+history-scan-queued-eta = Verlaufsimport in der Warteschlange, ca. {$eta}. Ich poste das Ergebnis hier.
+scan-eta-queue = Chats vor dir in der Warteschlange: {$count}.
+scan-eta-under-min = < 1 Min.
+scan-eta-minutes = ~{$min}–{$max} Min.
+scan-eta-hours = ~{$min}–{$max} Std.
+history-scan-need-admin-retry = Um den Chatverlauf zu importieren, mach mich zum Admin mit dem Recht, Nutzer einzuladen, und tippe dann erneut auf „{ button-welcome-import }“.
+history-scan-hidden-retry = Der Chatverlauf ist für neue Mitglieder verborgen, daher sieht der Scanner keine älteren Nachrichten. Öffne die Chat-Einstellungen → Chatverlauf für neue Mitglieder → Sichtbar und tippe dann erneut auf „{ button-welcome-import }“. Nach dem Import kannst du ihn wieder verbergen.
+history-rescan-confirm =
+    Den Chatverlauf erneut lesen?
+
+    Der Scanner liest den ganzen Verlauf und ergänzt, was fehlt: Ein Tag, an dem er mehr Nachrichten findet als die Statistik hat, wird aktualisiert. Die vorhandene Statistik sinkt nie.

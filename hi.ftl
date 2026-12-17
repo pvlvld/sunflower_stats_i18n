@@ -296,3 +296,30 @@ chat-cleanup-stopped = 🧹 सफ़ाई रोकी गई: {$removed} ह�
 chat-cleanup-no-rights = ⚠️ सफ़ाई रोकी गई: बोट को "Ban users" एडमिन अधिकार चाहिए। उससे पहले हटाए गए: {$removed}।
 chat-cleanup-mention = 🧹 ये सदस्य निष्क्रिय सफ़ाई की सूची में हैं:
 chart-color-webapp = 🎨 चार्ट और फ़ॉन्ट का रंग अब ऐप में, लाइव प्रीव्यू के साथ चुना जाता है।
+
+# Group welcome (on joining a group) and the history import time estimate
+welcome-group =
+    🌻 सूरजमुखी चैट में है — गतिविधि गिनना शुरू कर दिया है (संदेशों का टेक्स्ट सेव नहीं करता)।
+
+    • /stats — चैट के आँकड़े और ग्राफ़
+    • /i — आपके निजी आँकड़े
+    • /help — कमांड और सुविधाएँ
+    • /about — बोट के बारे में
+welcome-import-started = 📥 इतिहास आयात शुरू हो चुका है — जल्द ही /stats में पुराने संदेश भी दिखेंगे।
+welcome-import-offer = 📥 मैं पुराने संदेश आयात कर सकता हूँ ताकि ग्राफ़ और रैंकिंग तुरंत दिखें (स्कैनर के जुड़ने के लिए उपयोगकर्ताओं को आमंत्रित करने की अनुमति चाहिए)। अनुमानित समय: {$eta}।
+button-welcome-app = 📊 ऐप
+button-welcome-language = 🌐 भाषा: {$language}
+button-welcome-import = 📥 इतिहास आयात करें
+button-back = ← वापस
+error-chat-admin-only = केवल चैट एडमिन के लिए।
+history-scan-queued-eta = इतिहास आयात कतार में है, लगभग {$eta}। परिणाम यहीं बताऊँगा।
+scan-eta-queue = कतार में आपसे पहले चैट: {$count}।
+scan-eta-under-min = < 1 मिनट
+scan-eta-minutes = ~{$min}–{$max} मिनट
+scan-eta-hours = ~{$min}–{$max} घंटे
+history-scan-need-admin-retry = चैट इतिहास आयात करने के लिए मुझे उपयोगकर्ताओं को आमंत्रित करने के अधिकार के साथ एडमिन बनाएँ, फिर «{ button-welcome-import }» दोबारा दबाएँ।
+history-scan-hidden-retry = चैट इतिहास नए सदस्यों से छिपा है, इसलिए स्कैनर पुराने संदेश नहीं देख सकता। चैट सेटिंग्स → नए सदस्यों के लिए चैट इतिहास → दृश्यमान चुनें, फिर «{ button-welcome-import }» दोबारा दबाएँ। आयात के बाद आप इसे फिर से छिपा सकते हैं।
+history-rescan-confirm =
+    चैट इतिहास दोबारा पढ़ें?
+
+    स्कैनर पूरा इतिहास पढ़कर जो कमी है उसे भरेगा: जिस दिन उसे आँकड़ों से ज़्यादा संदेश मिलेंगे, वह दिन अपडेट होगा। मौजूदा आँकड़े कभी कम नहीं होंगे।

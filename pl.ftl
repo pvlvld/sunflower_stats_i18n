@@ -299,3 +299,30 @@ chat-cleanup-stopped = 🧹 Czyszczenie zatrzymane: usunięto {$removed}, nie ud
 chat-cleanup-no-rights = ⚠️ Czyszczenie zatrzymane: bot potrzebuje uprawnienia admina „Blokowanie użytkowników”. Usunięto wcześniej: {$removed}.
 chat-cleanup-mention = 🧹 Ci członkowie są na liście czyszczenia nieaktywnych:
 chart-color-webapp = 🎨 Kolor wykresu i czcionki wybierasz teraz w aplikacji, od razu na podglądzie na żywo.
+
+# Group welcome (on joining a group) and the history import time estimate
+welcome-group =
+    🌻 Sunflower jest w czacie — już liczę aktywność (nie zapisuję treści wiadomości).
+
+    • /stats — statystyki i wykres czatu
+    • /i — Twoje osobiste statystyki
+    • /help — komendy i funkcje
+    • /about — o bocie
+welcome-import-started = 📥 Import historii już trwa — wkrótce /stats uwzględni też starsze wiadomości.
+welcome-import-offer = 📥 Mogę zaimportować starsze wiadomości, żeby wykresy i rankingi pojawiły się od razu (potrzebne jest prawo zapraszania użytkowników, by skaner mógł dołączyć). Szacowany czas: {$eta}.
+button-welcome-app = 📊 Aplikacja
+button-welcome-language = 🌐 Język: {$language}
+button-welcome-import = 📥 Importuj historię
+button-back = ← Wstecz
+error-chat-admin-only = Tylko dla administratorów czatu.
+history-scan-queued-eta = Import historii w kolejce, ok. {$eta}. Wynik napiszę tutaj.
+scan-eta-queue = Czatów przed Tobą w kolejce: {$count}.
+scan-eta-under-min = < 1 min
+scan-eta-minutes = ~{$min}–{$max} min
+scan-eta-hours = ~{$min}–{$max} godz.
+history-scan-need-admin-retry = Aby zaimportować historię czatu, zrób mnie administratorem z prawem zapraszania użytkowników i ponownie naciśnij „{ button-welcome-import }”.
+history-scan-hidden-retry = Historia czatu jest ukryta przed nowymi członkami, więc skaner nie widzi starszych wiadomości. Otwórz ustawienia czatu → Historia czatu dla nowych członków → Widoczna i ponownie naciśnij „{ button-welcome-import }”. Po imporcie możesz ją znowu ukryć.
+history-rescan-confirm =
+    Przeczytać historię czatu jeszcze raz?
+
+    Skaner przeczyta całą historię i uzupełni braki: dzień, w którym znajdzie więcej wiadomości, niż mają statystyki, zostanie zaktualizowany. Obecne statystyki nigdy nie spadną.

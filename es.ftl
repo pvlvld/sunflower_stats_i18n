@@ -268,3 +268,30 @@ chat-cleanup-stopped = 🧹 Limpieza detenida: {$removed} quitados, {$failed} fa
 chat-cleanup-no-rights = ⚠️ Limpieza detenida: el bot necesita el permiso de admin «Bloquear usuarios». Quitados antes: {$removed}.
 chat-cleanup-mention = 🧹 Estos miembros están en la lista de limpieza de inactivos:
 chart-color-webapp = 🎨 El color del gráfico y de la fuente ahora se elige en la app, con vista previa en vivo.
+
+# Group welcome (on joining a group) and the history import time estimate
+welcome-group =
+    🌻 Girasol está en el chat — ya cuento la actividad (no guardo el texto de los mensajes).
+
+    • /stats — estadísticas y gráfico del chat
+    • /i — tus estadísticas personales
+    • /help — comandos y funciones
+    • /about — sobre el bot
+welcome-import-started = 📥 La importación del historial ya empezó — pronto /stats incluirá también los mensajes anteriores.
+welcome-import-offer = 📥 Puedo importar los mensajes anteriores para que los gráficos y rankings aparezcan enseguida (necesito permiso para invitar usuarios para que el escáner pueda unirse). Tiempo estimado: {$eta}.
+button-welcome-app = 📊 App
+button-welcome-language = 🌐 Idioma: {$language}
+button-welcome-import = 📥 Importar historial
+button-back = ← Atrás
+error-chat-admin-only = Solo para administradores del chat.
+history-scan-queued-eta = Importación del historial en cola, aprox. {$eta}. Publicaré el resultado aquí.
+scan-eta-queue = Chats antes que el tuyo en la cola: {$count}.
+scan-eta-under-min = < 1 min
+scan-eta-minutes = ~{$min}–{$max} min
+scan-eta-hours = ~{$min}–{$max} h
+history-scan-need-admin-retry = Para importar el historial del chat, hazme administrador con permiso para invitar usuarios y vuelve a pulsar «{ button-welcome-import }».
+history-scan-hidden-retry = El historial del chat está oculto para los nuevos miembros, así que el escáner no puede ver mensajes antiguos. Abre los ajustes del chat → Historial del chat para nuevos miembros → Visible y vuelve a pulsar «{ button-welcome-import }». Puedes volver a ocultarlo cuando termine la importación.
+history-rescan-confirm =
+    ¿Volver a leer el historial del chat?
+
+    El escáner lee todo el historial y completa lo que falta: un día en el que encuentre más mensajes de los que hay en las estadísticas se actualiza. Las estadísticas actuales nunca bajan.

@@ -299,3 +299,30 @@ chat-cleanup-stopped = 🧹 توقّف التنظيف: تمت إزالة {$remov
 chat-cleanup-no-rights = ⚠️ توقّف التنظيف: يحتاج البوت إلى صلاحية المشرف «حظر المستخدمين». عدد من أُزيلوا قبل ذلك: {$removed}.
 chat-cleanup-mention = 🧹 هؤلاء الأعضاء مدرجون في قائمة تنظيف غير النشطين:
 chart-color-webapp = 🎨 يتم الآن اختيار ألوان الرسم البياني والخط في التطبيق مع معاينة مباشرة.
+
+# Group welcome (on joining a group) and the history import time estimate
+welcome-group =
+    🌻 Sunflower في المحادثة — أحسب النشاط بالفعل (لا أحفظ نصوص الرسائل).
+
+    • /stats — إحصائيات المحادثة ورسمها البياني
+    • /i — إحصائياتك الشخصية
+    • /help — الأوامر والميزات
+    • /about — حول البوت
+welcome-import-started = 📥 بدأ استيراد السجل — قريبًا سيشمل /stats الرسائل الأقدم أيضًا.
+welcome-import-offer = 📥 يمكنني استيراد الرسائل الأقدم لتظهر الرسوم البيانية والتصنيفات فورًا (يتطلب صلاحية دعوة المستخدمين لينضم الماسح). الوقت المتوقع: {$eta}.
+button-welcome-app = 📊 لوحة التحكم
+button-welcome-language = 🌐 اللغة: {$language}
+button-welcome-import = 📥 استيراد السجل
+button-back = → رجوع
+error-chat-admin-only = لمشرفي المحادثة فقط.
+history-scan-queued-eta = تمت إضافة استيراد السجل إلى قائمة الانتظار، المدة المتوقعة {$eta}. سأنشر النتيجة هنا.
+scan-eta-queue = محادثات قبلك في قائمة الانتظار: {$count}.
+scan-eta-under-min = < 1 دقيقة
+scan-eta-minutes = ~{$min}–{$max} دقيقة
+scan-eta-hours = ~{$min}–{$max} ساعة
+history-scan-need-admin-retry = لاستيراد سجل المحادثة، اجعلني مشرفًا مع صلاحية دعوة المستخدمين، ثم اضغط «{ button-welcome-import }» مرة أخرى.
+history-scan-hidden-retry = سجل المحادثة مخفي عن الأعضاء الجدد، لذا لا يستطيع الماسح رؤية الرسائل القديمة. افتح إعدادات المحادثة ← سجل المحادثة للأعضاء الجدد ← ظاهر، ثم اضغط «{ button-welcome-import }» مرة أخرى. يمكنك إخفاؤه مجددًا بعد انتهاء الاستيراد.
+history-rescan-confirm =
+    إعادة قراءة سجل المحادثة؟
+
+    سيقرأ الماسح السجل كاملًا ويكمل ما ينقص: اليوم الذي يجد فيه رسائل أكثر مما في الإحصائيات سيتم تحديثه. الإحصائيات الحالية لن تنقص أبدًا.

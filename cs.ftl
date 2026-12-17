@@ -298,3 +298,30 @@ chat-cleanup-stopped = 🧹 Čištění zastaveno: odstraněno {$removed}, nepod
 chat-cleanup-no-rights = ⚠️ Čištění zastaveno: bot potřebuje admin právo „Blokovat uživatele“. Předtím odstraněno: {$removed}.
 chat-cleanup-mention = 🧹 Tito členové jsou na seznamu k čištění neaktivních:
 chart-color-webapp = 🎨 Barvu grafu a písma teď vybíráš v aplikaci, rovnou na živém náhledu.
+
+# Group welcome (on joining a group) and the history import time estimate
+welcome-group =
+    🌻 Slunečnice je v chatu — už počítám aktivitu (texty zpráv neukládám).
+
+    • /stats — statistiky a graf chatu
+    • /i — vaše osobní statistiky
+    • /help — příkazy a funkce
+    • /about — o botovi
+welcome-import-started = 📥 Import historie už běží — /stats brzy zahrne i starší zprávy.
+welcome-import-offer = 📥 Můžu načíst starší zprávy, aby se grafy a žebříčky zobrazily hned (je potřeba právo zvát uživatele, aby se skener mohl připojit). Odhadovaný čas: {$eta}.
+button-welcome-app = 📊 Aplikace
+button-welcome-language = 🌐 Jazyk: {$language}
+button-welcome-import = 📥 Importovat historii
+button-back = ← Zpět
+error-chat-admin-only = Povoleno pouze správcům chatu.
+history-scan-queued-eta = Import historie je ve frontě, odhadem {$eta}. Výsledek napíšu sem.
+scan-eta-queue = Chatů ve frontě před vámi: {$count}.
+scan-eta-under-min = < 1 min
+scan-eta-minutes = ~{$min}–{$max} min
+scan-eta-hours = ~{$min}–{$max} h
+history-scan-need-admin-retry = Pro import historie chatu mě udělejte správcem s právem zvát uživatele a klepněte znovu na „{ button-welcome-import }“.
+history-scan-hidden-retry = Historie chatu je pro nové členy skrytá, takže skener nevidí starší zprávy. Otevřete nastavení chatu → Historie chatu pro nové členy → Viditelná a klepněte znovu na „{ button-welcome-import }“. Po importu ji můžete znovu skrýt.
+history-rescan-confirm =
+    Znovu přečíst historii chatu?
+
+    Skener přečte celou historii a doplní, co chybí: den, ve kterém najde víc zpráv, než mají statistiky, se aktualizuje. Stávající statistiky se nikdy nesníží.

@@ -299,3 +299,30 @@ chat-cleanup-stopped = 🧹 清理已停止：已移除 {$removed} 人，失败 
 chat-cleanup-no-rights = ⚠️ 清理已停止：机器人需要“封禁用户”管理员权限。停止前已移除：{$removed} 人。
 chat-cleanup-mention = 🧹 以下成员在本次不活跃清理名单中：
 chart-color-webapp = 🎨 图表与文字颜色现已在应用内设置，支持实时预览。
+
+# Group welcome (on joining a group) and the history import time estimate
+welcome-group =
+    🌻 Sunflower 已加入群聊 — 已开始统计活跃度（不保存消息内容）。
+
+    • /stats — 群聊统计和图表
+    • /i — 你的个人统计
+    • /help — 指令与功能
+    • /about — 关于机器人
+welcome-import-started = 📥 历史记录导入已开始 — /stats 很快也会包含更早的消息。
+welcome-import-offer = 📥 我可以导入更早的消息，让图表和排行榜立即显示（需要“邀请用户”权限，以便扫描账号加入）。预计时间：{$eta}。
+button-welcome-app = 📊 控制台
+button-welcome-language = 🌐 语言：{$language}
+button-welcome-import = 📥 导入历史记录
+button-back = ← 返回
+error-chat-admin-only = 仅限群管理员使用。
+history-scan-queued-eta = 历史记录导入已加入队列，预计 {$eta}，完成后我会在这里通知结果。
+scan-eta-queue = 队列中排在你前面的群聊：{$count}。
+scan-eta-under-min = < 1 分钟
+scan-eta-minutes = 约 {$min}–{$max} 分钟
+scan-eta-hours = 约 {$min}–{$max} 小时
+history-scan-need-admin-retry = 如需导入群聊历史记录，请将我设为管理员并授予“邀请用户”权限，然后再次点击“{ button-welcome-import }”。
+history-scan-hidden-retry = 群聊历史记录对新成员不可见，扫描器无法读取旧消息。请打开群聊设置 → 新成员可见历史记录 → 可见，然后再次点击“{ button-welcome-import }”。导入完成后可重新隐藏。
+history-rescan-confirm =
+    要重新读取群聊历史吗？
+
+    扫描器会读取全部历史并补全缺失：某天读到的消息比统计中多时，该天会更新。现有统计不会减少。

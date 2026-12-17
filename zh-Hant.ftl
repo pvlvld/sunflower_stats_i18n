@@ -299,3 +299,30 @@ chat-cleanup-stopped = 🧹 清理已停止：已移除 {$removed} 人，失敗 
 chat-cleanup-no-rights = ⚠️ 清理已停止：機器人需要「封鎖使用者」管理員權限。停止前已移除：{$removed} 人。
 chat-cleanup-mention = 🧹 以下成員在本次不活躍清理名單中：
 chart-color-webapp = 🎨 圖表與文字顏色現已改於應用程式內設定，支援即時預覽。
+
+# Group welcome (on joining a group) and the history import time estimate
+welcome-group =
+    🌻 Sunflower 已加入群組 — 已開始統計活躍度（不儲存訊息內容）。
+
+    • /stats — 群組統計和圖表
+    • /i — 你的個人統計
+    • /help — 指令與功能
+    • /about — 關於機器人
+welcome-import-started = 📥 歷史紀錄匯入已開始 — /stats 很快也會包含更早的訊息。
+welcome-import-offer = 📥 我可以匯入更早的訊息，讓圖表和排行榜立即顯示（需要「邀請使用者」權限，以便掃描帳號加入）。預計時間：{$eta}。
+button-welcome-app = 📊 控制台
+button-welcome-language = 🌐 語言：{$language}
+button-welcome-import = 📥 匯入歷史紀錄
+button-back = ← 返回
+error-chat-admin-only = 僅限群組管理員使用。
+history-scan-queued-eta = 歷史紀錄匯入已加入佇列，預計 {$eta}，完成後我會在這裡通知結果。
+scan-eta-queue = 佇列中排在你前面的群組：{$count}。
+scan-eta-under-min = < 1 分鐘
+scan-eta-minutes = 約 {$min}–{$max} 分鐘
+scan-eta-hours = 約 {$min}–{$max} 小時
+history-scan-need-admin-retry = 如需匯入群組歷史紀錄，請將我設為管理員並授予「邀請使用者」權限，然後再次點擊「{ button-welcome-import }」。
+history-scan-hidden-retry = 群組歷史紀錄對新成員不可見，掃描器無法讀取舊訊息。請開啟群組設定 → 新成員的聊天紀錄 → 可見，然後再次點擊「{ button-welcome-import }」。匯入完成後可重新隱藏。
+history-rescan-confirm =
+    要重新讀取群組歷史嗎？
+
+    掃描器會讀取全部歷史並補齊缺漏：某天讀到的訊息比統計中多時，該天會更新。現有統計不會減少。
