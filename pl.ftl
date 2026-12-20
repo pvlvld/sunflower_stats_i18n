@@ -326,3 +326,25 @@ history-rescan-confirm =
     Przeczytać historię czatu jeszcze raz?
 
     Skaner przeczyta całą historię i uzupełni braki: dzień, w którym znajdzie więcej wiadomości, niż mają statystyki, zostanie zaktualizowany. Obecne statystyki nigdy nie spadną.
+
+# STARS PAYMENTS
+payments-unavailable = Ten zakup jest teraz niedostępny.
+payments-already-owned = To już zostało kupione, nie trzeba płacić drugi raz.
+payments-campaign-closed = Ta zbiórka jest już zamknięta.
+payments-over-goal = Do celu brakuje mniej gwiazdek. Otwórz zbiórkę ponownie i wybierz mniejszą kwotę.
+payments-try-later = Coś poszło nie tak. Spróbuj ponownie za minutę, gwiazdki nie zostały pobrane.
+payments-id = ID płatności
+payments-receipt = ✅ Opłacono: <b>{$item}</b>, {$stars} ⭐. Dziękujemy!
+payments-gift-received = 🎁 {$from} daje ci prezent: <b>{$item}</b>!
+payments-contributed = ✅ Twój wkład: {$stars} ⭐. Zebrano {$raised} z {$goal} ⭐. Jeśli cel nie zostanie osiągnięty na czas, gwiazdki wrócą automatycznie.
+payments-funded = 🎉 Twoje {$stars} ⭐ domknęło zbiórkę! Boost czatu jest aktywny.
+payments-funded-chat = 🚀 Cel osiągnięty! Czat otrzymuje: <b>{$item}</b>. Dziękujemy wszystkim za wkład!
+payments-late-refund = Zbiórka zamknęła się, zanim dotarła twoja płatność, więc {$stars} ⭐ wraca do ciebie automatycznie.
+payments-expired-chat = Zbiórka na boost czatu nie osiągnęła celu na czas. Wszystkie wpłaty zwrócono.
+payments-not-delivered = Otrzymaliśmy płatność, ale nie udało się wydać zakupu. Napisz do nas przez /paysupport i podaj to ID, naprawimy to.
+payments-support =
+    ⭐ <b>Pomoc w płatnościach</b>
+
+    Problem z zakupem albo potrzebujesz zwrotu? Napisz do @pvlvld i podaj ID płatności. Gwiazdki wracają na twoje saldo w Telegramie, a zakup zostaje anulowany. Wpłaty na zbiórkę, która nie osiągnęła celu, są zwracane automatycznie. Pomoc Telegrama nie obsługuje zakupów w tym bocie.
+payments-support-empty = Nic jeszcze nie kupiono.
+payments-support-history = Ostatnie płatności:

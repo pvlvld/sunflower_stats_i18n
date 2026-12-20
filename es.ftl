@@ -295,3 +295,25 @@ history-rescan-confirm =
     ¿Volver a leer el historial del chat?
 
     El escáner lee todo el historial y completa lo que falta: un día en el que encuentre más mensajes de los que hay en las estadísticas se actualiza. Las estadísticas actuales nunca bajan.
+
+# STARS PAYMENTS
+payments-unavailable = Esta compra no está disponible ahora.
+payments-already-owned = Esto ya está comprado, no hace falta pagar dos veces.
+payments-campaign-closed = Esta colecta ya está cerrada.
+payments-over-goal = Faltan menos estrellas para la meta. Abre la colecta de nuevo y elige una cantidad menor.
+payments-try-later = Algo salió mal. Inténtalo de nuevo en un minuto, no se cobraron estrellas.
+payments-id = ID del pago
+payments-receipt = ✅ Pagado: <b>{$item}</b>, {$stars} ⭐. ¡Gracias!
+payments-gift-received = 🎁 {$from} te regala: <b>{$item}</b>!
+payments-contributed = ✅ Aportaste {$stars} ⭐. Recaudado: {$raised} de {$goal} ⭐. Si no se alcanza la meta a tiempo, tus estrellas vuelven automáticamente.
+payments-funded = 🎉 ¡Tus {$stars} ⭐ completaron la meta! El boost del chat está activo.
+payments-funded-chat = 🚀 ¡Meta alcanzada! El chat recibe: <b>{$item}</b>. ¡Gracias a todos los que aportaron!
+payments-late-refund = La colecta se cerró antes de que llegara tu pago, así que tus {$stars} ⭐ se devuelven automáticamente.
+payments-expired-chat = La colecta para el boost del chat no alcanzó la meta a tiempo. Se devolvieron todos los aportes.
+payments-not-delivered = Recibimos tu pago, pero no pudimos entregar la compra. Escríbenos por /paysupport con este ID y lo arreglamos.
+payments-support =
+    ⭐ <b>Soporte de pagos</b>
+
+    ¿Problemas con una compra o necesitas un reembolso? Escribe a @pvlvld e incluye el ID del pago. Las estrellas vuelven a tu saldo de Telegram y la compra se cancela. Los aportes a una colecta que no alcanzó su meta se devuelven automáticamente. El soporte de Telegram no gestiona las compras de este bot.
+payments-support-empty = Todavía no has comprado nada.
+payments-support-history = Pagos recientes:

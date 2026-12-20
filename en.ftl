@@ -326,3 +326,25 @@ history-rescan-confirm =
     Re-read the chat history?
 
     The scanner reads the whole history and fills in what's missing: a day where it finds more messages than the statistics have gets updated. Existing statistics never go down.
+
+# STARS PAYMENTS
+payments-unavailable = This purchase isn't available right now.
+payments-already-owned = This is already owned, no need to pay twice.
+payments-campaign-closed = This fundraiser is already closed.
+payments-over-goal = Fewer Stars are left to the goal. Open the fundraiser again and pick a smaller amount.
+payments-try-later = Something went wrong. Try again in a minute, no Stars were charged.
+payments-id = Payment ID
+payments-receipt = ✅ Paid: <b>{$item}</b>, {$stars} ⭐. Thank you!
+payments-gift-received = 🎁 {$from} sent you a gift: <b>{$item}</b>!
+payments-contributed = ✅ You chipped in {$stars} ⭐. Raised {$raised} of {$goal} ⭐. If the goal isn't reached in time, your Stars come back automatically.
+payments-funded = 🎉 Your {$stars} ⭐ reached the goal! The chat boost is on.
+payments-funded-chat = 🚀 Goal reached! The chat gets: <b>{$item}</b>. Thanks to everyone who chipped in!
+payments-late-refund = The fundraiser closed before your payment arrived, so your {$stars} ⭐ are being returned automatically.
+payments-expired-chat = The chat boost fundraiser didn't reach its goal in time. All contributions were refunded.
+payments-not-delivered = We got your payment but couldn't deliver the purchase. Contact us via /paysupport with this ID and we'll fix it.
+payments-support =
+    ⭐ <b>Payment support</b>
+
+    Trouble with a purchase, or need a refund? Write to @pvlvld and include the payment ID. Stars go back to your Telegram balance, and the purchase is cancelled. Contributions to a fundraiser that missed its goal are refunded automatically. Telegram support can't help with purchases made in this bot.
+payments-support-empty = You haven't bought anything yet.
+payments-support-history = Recent payments:

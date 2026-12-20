@@ -325,3 +325,25 @@ history-rescan-confirm =
     Znovu přečíst historii chatu?
 
     Skener přečte celou historii a doplní, co chybí: den, ve kterém najde víc zpráv, než mají statistiky, se aktualizuje. Stávající statistiky se nikdy nesníží.
+
+# STARS PAYMENTS
+payments-unavailable = Tento nákup teď není dostupný.
+payments-already-owned = Tohle už je zakoupené, není třeba platit dvakrát.
+payments-campaign-closed = Tato sbírka už je uzavřená.
+payments-over-goal = Do cíle zbývá méně hvězd. Otevřete sbírku znovu a zvolte menší částku.
+payments-try-later = Něco se pokazilo. Zkuste to za minutu znovu, žádné hvězdy nebyly strženy.
+payments-id = ID platby
+payments-receipt = ✅ Zaplaceno: <b>{$item}</b>, {$stars} ⭐. Děkujeme!
+payments-gift-received = 🎁 {$from} vám posílá dárek: <b>{$item}</b>!
+payments-contributed = ✅ Přispěli jste {$stars} ⭐. Vybráno {$raised} z {$goal} ⭐. Pokud se cíl nenaplní včas, hvězdy se vám automaticky vrátí.
+payments-funded = 🎉 Vašich {$stars} ⭐ naplnilo cíl! Boost chatu je aktivní.
+payments-funded-chat = 🚀 Cíl splněn! Chat získává: <b>{$item}</b>. Děkujeme všem, kdo přispěli!
+payments-late-refund = Sbírka se uzavřela dříve, než dorazila vaše platba, proto se vám {$stars} ⭐ automaticky vrací.
+payments-expired-chat = Sbírka na boost chatu nedosáhla cíle včas. Všechny příspěvky byly vráceny.
+payments-not-delivered = Platbu jsme přijali, ale nákup se nepodařilo doručit. Napište nám přes /paysupport s tímto ID a napravíme to.
+payments-support =
+    ⭐ <b>Podpora plateb</b>
+
+    Problém s nákupem nebo potřebujete vrátit peníze? Napište @pvlvld a přiložte ID platby. Hvězdy se vrátí na váš zůstatek v Telegramu a nákup se zruší. Příspěvky do sbírky, která nedosáhla cíle, se vracejí automaticky. Podpora Telegramu nákupy v tomto botovi neřeší.
+payments-support-empty = Zatím jste nic nekoupili.
+payments-support-history = Poslední platby:

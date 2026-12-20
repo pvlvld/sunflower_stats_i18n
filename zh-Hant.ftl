@@ -326,3 +326,25 @@ history-rescan-confirm =
     要重新讀取群組歷史嗎？
 
     掃描器會讀取全部歷史並補齊缺漏：某天讀到的訊息比統計中多時，該天會更新。現有統計不會減少。
+
+# STARS PAYMENTS
+payments-unavailable = 此商品暫時無法購買。
+payments-already-owned = 已經擁有，無需重複付款。
+payments-campaign-closed = 此次集資已結束。
+payments-over-goal = 距離目標所需的星星已少於此數。請重新開啟集資並選擇較小的數量。
+payments-try-later = 出了點問題。請一分鐘後重試，未扣除任何星星。
+payments-id = 付款 ID
+payments-receipt = ✅ 已付款：<b>{$item}</b>，{$stars} ⭐。謝謝！
+payments-gift-received = 🎁 {$from} 送給你：<b>{$item}</b>！
+payments-contributed = ✅ 你貢獻了 {$stars} ⭐。已募集 {$raised} / {$goal} ⭐。若未按時達成目標，星星會自動退回。
+payments-funded = 🎉 你的 {$stars} ⭐ 讓集資達成目標！群組加速已開啟。
+payments-funded-chat = 🚀 目標達成！群組獲得：<b>{$item}</b>。感謝每一位參與者！
+payments-late-refund = 集資在你的付款到達前已結束，{$stars} ⭐ 將自動退回給你。
+payments-expired-chat = 群組加速集資未能按時達成目標，所有貢獻均已退回。
+payments-not-delivered = 我們已收到付款，但未能發放商品。請透過 /paysupport 聯絡我們並附上此 ID，我們會處理。
+payments-support =
+    ⭐ <b>付款支援</b>
+
+    購買遇到問題或需要退款？請聯絡 @pvlvld 並附上付款 ID。星星會退回你的 Telegram 餘額，購買隨之取消。未達成目標的集資貢獻會自動退回。Telegram 客服無法處理本機器人內的購買。
+payments-support-empty = 你還沒有購買過任何東西。
+payments-support-history = 最近的付款：

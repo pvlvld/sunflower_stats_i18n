@@ -326,3 +326,25 @@ history-rescan-confirm =
     Den Chatverlauf erneut lesen?
 
     Der Scanner liest den ganzen Verlauf und ergänzt, was fehlt: Ein Tag, an dem er mehr Nachrichten findet als die Statistik hat, wird aktualisiert. Die vorhandene Statistik sinkt nie.
+
+# STARS PAYMENTS
+payments-unavailable = Dieser Kauf ist gerade nicht verfügbar.
+payments-already-owned = Das ist bereits gekauft, du musst nicht doppelt zahlen.
+payments-campaign-closed = Diese Sammelaktion ist bereits beendet.
+payments-over-goal = Bis zum Ziel fehlen weniger Sterne. Öffne die Sammelaktion erneut und wähle einen kleineren Betrag.
+payments-try-later = Etwas ist schiefgelaufen. Versuch es in einer Minute erneut, es wurden keine Sterne abgebucht.
+payments-id = Zahlungs-ID
+payments-receipt = ✅ Bezahlt: <b>{$item}</b>, {$stars} ⭐. Danke!
+payments-gift-received = 🎁 {$from} schenkt dir: <b>{$item}</b>!
+payments-contributed = ✅ Dein Beitrag: {$stars} ⭐. Gesammelt: {$raised} von {$goal} ⭐. Wird das Ziel nicht rechtzeitig erreicht, bekommst du deine Sterne automatisch zurück.
+payments-funded = 🎉 Deine {$stars} ⭐ haben das Ziel erreicht! Der Chat-Boost ist aktiv.
+payments-funded-chat = 🚀 Ziel erreicht! Der Chat bekommt: <b>{$item}</b>. Danke an alle, die mitgemacht haben!
+payments-late-refund = Die Sammelaktion endete, bevor deine Zahlung ankam. Deine {$stars} ⭐ werden automatisch erstattet.
+payments-expired-chat = Die Sammelaktion für den Chat-Boost hat ihr Ziel nicht rechtzeitig erreicht. Alle Beiträge wurden erstattet.
+payments-not-delivered = Deine Zahlung ist da, aber der Kauf konnte nicht ausgeliefert werden. Melde dich über /paysupport mit dieser ID, wir beheben das.
+payments-support =
+    ⭐ <b>Zahlungssupport</b>
+
+    Probleme mit einem Kauf oder Erstattung gewünscht? Schreib an @pvlvld und gib die Zahlungs-ID an. Die Sterne gehen zurück auf dein Telegram-Guthaben, der Kauf wird storniert. Beiträge zu einer Sammelaktion, die ihr Ziel verfehlt hat, werden automatisch erstattet. Der Telegram-Support kann bei Käufen in diesem Bot nicht helfen.
+payments-support-empty = Du hast noch nichts gekauft.
+payments-support-history = Letzte Zahlungen:

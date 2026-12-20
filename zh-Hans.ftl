@@ -326,3 +326,25 @@ history-rescan-confirm =
     要重新读取群聊历史吗？
 
     扫描器会读取全部历史并补全缺失：某天读到的消息比统计中多时，该天会更新。现有统计不会减少。
+
+# STARS PAYMENTS
+payments-unavailable = 此商品暂时无法购买。
+payments-already-owned = 已经拥有，无需重复付款。
+payments-campaign-closed = 此次众筹已结束。
+payments-over-goal = 距离目标所需的星星已少于此数。请重新打开众筹并选择较小的数量。
+payments-try-later = 出了点问题。请一分钟后重试，未扣除任何星星。
+payments-id = 付款 ID
+payments-receipt = ✅ 已付款：<b>{$item}</b>，{$stars} ⭐。谢谢！
+payments-gift-received = 🎁 {$from} 送给你：<b>{$item}</b>！
+payments-contributed = ✅ 你贡献了 {$stars} ⭐。已筹集 {$raised} / {$goal} ⭐。若未按时达成目标，星星会自动退回。
+payments-funded = 🎉 你的 {$stars} ⭐ 让众筹达成目标！群组加速已开启。
+payments-funded-chat = 🚀 目标达成！群组获得：<b>{$item}</b>。感谢每一位参与者！
+payments-late-refund = 众筹在你的付款到达前已结束，{$stars} ⭐ 将自动退回给你。
+payments-expired-chat = 群组加速众筹未能按时达成目标，所有贡献均已退回。
+payments-not-delivered = 我们已收到付款，但未能发放商品。请通过 /paysupport 联系我们并附上此 ID，我们会处理。
+payments-support =
+    ⭐ <b>付款支持</b>
+
+    购买遇到问题或需要退款？请联系 @pvlvld 并附上付款 ID。星星会退回你的 Telegram 余额，购买随之取消。未达成目标的众筹贡献会自动退回。Telegram 客服无法处理本机器人内的购买。
+payments-support-empty = 你还没有购买过任何东西。
+payments-support-history = 最近的付款：
