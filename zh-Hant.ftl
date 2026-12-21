@@ -342,6 +342,7 @@ payments-funded-chat = 🚀 目標達成！群組獲得：<b>{$item}</b>。感�
 payments-late-refund = 集資在你的付款到達前已結束，{$stars} ⭐ 將自動退回給你。
 payments-limit-reached = 已達上限，無法再新增。
 payments-price-changed = 帳單開啟期間價格已變動，請重新發起購買。
+payments-chat-upgraded = 該群組已升級為超級群組，此帳單已失效，請從新群組重新發起購買。
 payments-limit-refund = 已達上限，{$stars} ⭐ 將自動退回給你。
 payments-price-refund = 帳單開啟期間價格已變動，{$stars} ⭐ 將自動退回給你。請重新發起購買。
 payments-expired-chat = 群組加速集資未能按時達成目標，所有貢獻均已退回。

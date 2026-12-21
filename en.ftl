@@ -342,6 +342,7 @@ payments-funded-chat = 🚀 Goal reached! The chat gets: <b>{$item}</b>. Thanks 
 payments-late-refund = The fundraiser closed before your payment arrived, so your {$stars} ⭐ are being returned automatically.
 payments-limit-reached = This already has the maximum, so no more can be added.
 payments-price-changed = The price changed while this invoice was open. Please open the purchase again.
+payments-chat-upgraded = This group became a supergroup, so this invoice no longer works. Please open the purchase again from the new group.
 payments-limit-refund = This already had the maximum, so your {$stars} ⭐ are being returned automatically.
 payments-price-refund = The price changed while this invoice was open, so your {$stars} ⭐ are being returned automatically. Please open the purchase again.
 payments-expired-chat = The chat boost fundraiser didn't reach its goal in time. All contributions were refunded.

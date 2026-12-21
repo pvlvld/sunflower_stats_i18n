@@ -311,6 +311,7 @@ payments-funded-chat = 🚀 ¡Meta alcanzada! El chat recibe: <b>{$item}</b>. ¡
 payments-late-refund = La colecta se cerró antes de que llegara tu pago, así que tus {$stars} ⭐ se devuelven automáticamente.
 payments-limit-reached = Ya está al máximo, no se puede añadir más.
 payments-price-changed = El precio cambió mientras la factura estaba abierta. Vuelve a abrir la compra.
+payments-chat-upgraded = Este grupo se convirtió en supergrupo, así que esta factura ya no es válida. Vuelve a abrir la compra desde el nuevo grupo.
 payments-limit-refund = Ya estaba al máximo, así que tus {$stars} ⭐ se devuelven automáticamente.
 payments-price-refund = El precio cambió mientras la factura estaba abierta, así que tus {$stars} ⭐ se devuelven automáticamente. Vuelve a abrir la compra.
 payments-expired-chat = La colecta para el boost del chat no alcanzó la meta a tiempo. Se devolvieron todos los aportes.

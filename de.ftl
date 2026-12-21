@@ -342,6 +342,7 @@ payments-funded-chat = 🚀 Ziel erreicht! Der Chat bekommt: <b>{$item}</b>. Dan
 payments-late-refund = Die Sammelaktion endete, bevor deine Zahlung ankam. Deine {$stars} ⭐ werden automatisch erstattet.
 payments-limit-reached = Hier ist das Maximum schon erreicht, mehr geht nicht.
 payments-price-changed = Der Preis hat sich geändert, während die Rechnung offen war. Öffne den Kauf bitte noch einmal.
+payments-chat-upgraded = Diese Gruppe ist jetzt eine Supergruppe, daher gilt diese Rechnung nicht mehr. Öffne den Kauf bitte noch einmal aus der neuen Gruppe.
 payments-limit-refund = Hier war das Maximum schon erreicht, deshalb werden deine {$stars} ⭐ automatisch erstattet.
 payments-price-refund = Der Preis hat sich geändert, während die Rechnung offen war, deshalb werden deine {$stars} ⭐ automatisch erstattet. Öffne den Kauf bitte noch einmal.
 payments-expired-chat = Die Sammelaktion für den Chat-Boost hat ihr Ziel nicht rechtzeitig erreicht. Alle Beiträge wurden erstattet.

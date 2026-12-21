@@ -342,6 +342,7 @@ payments-funded-chat = 🚀 目标达成！群组获得：<b>{$item}</b>。感�
 payments-late-refund = 众筹在你的付款到达前已结束，{$stars} ⭐ 将自动退回给你。
 payments-limit-reached = 已达到上限，无法再添加。
 payments-price-changed = 账单打开期间价格已变动，请重新发起购买。
+payments-chat-upgraded = 该群组已升级为超级群组，此账单已失效，请从新群组重新发起购买。
 payments-limit-refund = 已达到上限，{$stars} ⭐ 将自动退回给你。
 payments-price-refund = 账单打开期间价格已变动，{$stars} ⭐ 将自动退回给你。请重新发起购买。
 payments-expired-chat = 群组加速众筹未能按时达成目标，所有贡献均已退回。

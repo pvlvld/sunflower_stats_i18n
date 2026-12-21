@@ -341,6 +341,7 @@ payments-funded-chat = 🚀 Cíl splněn! Chat získává: <b>{$item}</b>. Děku
 payments-late-refund = Sbírka se uzavřela dříve, než dorazila vaše platba, proto se vám {$stars} ⭐ automaticky vrací.
 payments-limit-reached = Tady už je maximum, víc přidat nejde.
 payments-price-changed = Cena se změnila, zatímco byla faktura otevřená. Otevřete nákup znovu.
+payments-chat-upgraded = Z této skupiny se stala superskupina, proto tato faktura už neplatí. Otevřete nákup znovu z nové skupiny.
 payments-limit-refund = Tady už bylo maximum, proto se vám {$stars} ⭐ automaticky vrací.
 payments-price-refund = Cena se změnila, zatímco byla faktura otevřená, proto se vám {$stars} ⭐ automaticky vrací. Otevřete nákup znovu.
 payments-expired-chat = Sbírka na boost chatu nedosáhla cíle včas. Všechny příspěvky byly vráceny.

@@ -342,6 +342,7 @@ payments-funded-chat = 🚀 Cel osiągnięty! Czat otrzymuje: <b>{$item}</b>. Dz
 payments-late-refund = Zbiórka zamknęła się, zanim dotarła twoja płatność, więc {$stars} ⭐ wraca do ciebie automatycznie.
 payments-limit-reached = Osiągnięto już maksimum, nie da się dodać więcej.
 payments-price-changed = Cena zmieniła się, gdy faktura była otwarta. Otwórz zakup jeszcze raz.
+payments-chat-upgraded = Ta grupa stała się supergrupą, więc ta faktura już nie działa. Otwórz zakup jeszcze raz z nowej grupy.
 payments-limit-refund = Osiągnięto już wcześniej maksimum, więc {$stars} ⭐ wraca do ciebie automatycznie.
 payments-price-refund = Cena zmieniła się, gdy faktura była otwarta, więc {$stars} ⭐ wraca do ciebie automatycznie. Otwórz zakup jeszcze raz.
 payments-expired-chat = Zbiórka na boost czatu nie osiągnęła celu na czas. Wszystkie wpłaty zwrócono.
