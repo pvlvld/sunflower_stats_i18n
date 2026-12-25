@@ -24,7 +24,7 @@ help = 🌻Sunflower 統計機器人。
 
     🌻 <b>應用程式</b>：檢視群組和個人詳細統計、自訂圖表背景與配色、管理群組設定 — 點選下方按鈕或傳送 /web。
 
-    📊 <b>stats | /stats</b>：檢視昨天、今天、本週、本月、今年或指定日期的統計（例如 <code>/stats 2024.01.01</code> 或 <code>/stats 2024.01.01 2024.06.01</code>）。
+    📊 <b>/stats</b>：檢視昨天、今天、本週（/w）、本月（/m）、今年（/y）、全部時間（/statsall）或指定日期的統計（例如 <code>/stats 2024.01.01</code> 或 <code>/stats 2024.01.01 2024.06.01</code>）。
 
     📈 <b>/i</b>：檢視你的個人統計。
 
@@ -34,19 +34,17 @@ help = 🌻Sunflower 統計機器人。
 
     📉 <b>/inactive X</b>：依最早活躍時間檢視群組活躍清單（將 X 替換為頁碼）。
 
-    💅🏻 <b>/setMyBg</b>：更改 !me 和 !you 指令的圖表背景（在圖片說明中輸入指令）。所有群組通用。
+    💅🏻 <b>/setMyBg</b>：更改 /i 和 /you 指令的圖表背景（在圖片說明中輸入指令）。所有群組通用。
 
     💅🏻 <b>/setChatBg</b>：更改群組統計指令的圖表背景（在圖片說明中輸入指令）。
 
-    💅🏻 <b>!stats color</b>：更改統計圖表或文字顏色。（贊助者專屬）
+    🎨 <b>圖表與文字顏色</b>：在 /web 中免費自由設定，支援即時預覽。
 
     🏷 <b>/nick X</b>：設定自訂暱稱（替換 X）
 
     🧹 <b>/cleanup</b>：在網頁應用程式中清理不活躍成員（僅限群主）。
 
     🛏 <b>/rest</b>：保護某位成員不被清理（透過暱稱、使用者名稱或回覆訊息）。
-
-    🫣 <b>!hide</b>：將某位成員從統計中隱藏 / 重設其首次發言日期（透過暱稱、使用者名稱或回覆訊息）。
 
     ⚙️ <b>/settings</b>：群組設定。
 
@@ -155,7 +153,7 @@ streak-empty = 此群組暫無連續發言紀錄。
 
 # VS
 
-vs-how-to-use = ⚔️ 將你的群組與其他公開群組對比，或將自己與其他成員對比：
+vs-how-to-use = ⚔️ 將你的群組與其他公開群組比較，或將自己與其他成員比較：
     <code>/vs @username</code>
     或回覆某位成員的訊息。
 vs-not-found = 在群組成員或公開群組中找不到 {$username}。
@@ -320,8 +318,8 @@ scan-eta-queue = 佇列中排在你前面的群組：{$count}。
 scan-eta-under-min = < 1 分鐘
 scan-eta-minutes = 約 {$min}–{$max} 分鐘
 scan-eta-hours = 約 {$min}–{$max} 小時
-history-scan-need-admin-retry = 如需匯入群組歷史紀錄，請將我設為管理員並授予「邀請使用者」權限，然後再次點擊「{ button-welcome-import }」。
-history-scan-hidden-retry = 群組歷史紀錄對新成員不可見，掃描器無法讀取舊訊息。請開啟群組設定 → 新成員的聊天紀錄 → 可見，然後再次點擊「{ button-welcome-import }」。匯入完成後可重新隱藏。
+history-scan-need-admin-retry = 如需匯入群組歷史紀錄，請將我設為管理員並授予「邀請使用者」權限，然後再次點選「{ button-welcome-import }」。
+history-scan-hidden-retry = 群組歷史紀錄對新成員不可見，掃描器無法讀取舊訊息。請開啟群組設定 → 新成員的聊天紀錄 → 可見，然後再次點選「{ button-welcome-import }」。匯入完成後可重新隱藏。
 history-rescan-confirm =
     要重新讀取群組歷史嗎？
 
@@ -337,15 +335,15 @@ payments-id = 付款 ID
 payments-receipt = ✅ 已付款：<b>{$item}</b>，{$stars} ⭐。謝謝！
 payments-gift-received = 🎁 {$from} 送給你：<b>{$item}</b>！
 payments-contributed = ✅ 你貢獻了 {$stars} ⭐。已募集 {$raised} / {$goal} ⭐。若未按時達成目標，星星會自動退回。
-payments-funded = 🎉 你的 {$stars} ⭐ 讓集資達成目標！群組加速已開啟。
+payments-funded = 🎉 你的 {$stars} ⭐ 讓集資達成目標！群組助力已開啟。
 payments-funded-chat = 🚀 目標達成！群組獲得：<b>{$item}</b>。感謝每一位參與者！
 payments-late-refund = 集資在你的付款到達前已結束，{$stars} ⭐ 將自動退回給你。
 payments-limit-reached = 已達上限，無法再新增。
-payments-price-changed = 帳單開啟期間價格已變動，請重新發起購買。
-payments-chat-upgraded = 該群組已升級為超級群組，此帳單已失效，請從新群組重新發起購買。
+payments-price-changed = 付款頁面開啟期間價格已變動，請重新發起購買。
+payments-chat-upgraded = 該群組已升級為超級群組，此付款頁面已失效，請從新群組重新發起購買。
 payments-limit-refund = 已達上限，{$stars} ⭐ 將自動退回給你。
-payments-price-refund = 帳單開啟期間價格已變動，{$stars} ⭐ 將自動退回給你。請重新發起購買。
-payments-expired-chat = 群組加速集資未能按時達成目標，所有貢獻均已退回。
+payments-price-refund = 付款頁面開啟期間價格已變動，{$stars} ⭐ 將自動退回給你。請重新發起購買。
+payments-expired-chat = 群組助力集資未能按時達成目標，所有貢獻均已退回。
 payments-not-delivered = 我們已收到付款，但未能發放商品。請透過 /paysupport 聯絡我們並附上此 ID，我們會處理。
 payments-support =
     ⭐ <b>付款支援</b>

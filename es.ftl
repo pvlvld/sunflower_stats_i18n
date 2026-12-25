@@ -5,7 +5,7 @@ change-locale = Para cambiar el idioma, haz clic en uno de los botones de abajo.
 
     Seleccionado actualmente: {$language}
 
-start = 🌻 Bot Girasol | Estadísticas – ¡la forma más cómoda de seguir la actividad de tu chat!
+start = 🌻 Bot Sunflower | Estadísticas – ¡la forma más cómoda de seguir la actividad de tu chat!
 
     🔍 ¿Qué puede hacer el bot?
 
@@ -18,34 +18,32 @@ start = 🌻 Bot Girasol | Estadísticas – ¡la forma más cómoda de seguir l
     ¡Añade el bot, explora la actividad y haz tu chat aún más interesante! 💬
     👉 Saber más: soniashnyk.t.me
 
-help = 🌻 Bot de estadísticas Girasol.
+help = 🌻 Bot de estadísticas Sunflower.
     Consulta las estadísticas y la actividad de tu chat:
 
     🌻 <b>App</b>: estadísticas detalladas de chats y perfiles, fondos y colores de gráficos, ajustes del chat — botón de abajo o /web.
 
     📊 <b>Estadísticas | /stats</b>: ayer, día, semana, mes, año, por fecha (ej. <code>/stats 2024.01.01</code> o <code>/stats 2024.01.01 2024.06.01</code>).
 
-    📈 <b>/i | !yo</b>: ver mis estadísticas.
+    📈 <b>/i</b>: ver mis estadísticas.
 
     📈 <b>/i</b>: ver mi top personal de chats y estadísticas (en privado con el bot).
 
-    📈 <b>/you | !tu</b>: ver estadísticas de otro (username, nombre o en respuesta).
+    📈 <b>/you</b>: ver estadísticas de otro (username, nombre o en respuesta).
 
-    📉 <b>!inactivos X</b>: ver la lista de actividad desde el más antiguo (X es el número de página).
+    📉 <b>/inactive X</b>: ver la lista de actividad desde el más antiguo (X es el número de página).
 
-    💅🏻 <b>!stats fondo yo | /setMyBg</b>: Cambiar el fondo para los comandos !yo y !tu (escribe el comando en la descripción de la imagen). Funciona en todos los chats.
+    💅🏻 <b>/setMyBg</b>: Cambiar el fondo para los comandos /i y /you (escribe el comando en la descripción de la imagen). Funciona en todos los chats.
 
-    💅🏻 <b>!stats fondo chat | /setChatBg</b>: Cambiar el fondo para las estadísticas del chat (escribe el comando en la descripción de la imagen).
+    💅🏻 <b>/setChatBg</b>: Cambiar el fondo para las estadísticas del chat (escribe el comando en la descripción de la imagen).
 
-    💅🏻 <b>!stats color</b>: Cambiar el color del gráfico o la fuente (donación).
+    🎨 Cambiar el color del gráfico o de la fuente: en la app (/web).
 
     🏷 <b>/nick | +nick X</b>: establecer un apodo (en lugar de X). Eliminar apodo: -nick.
 
     🧹 <b>/cleanup</b>: quitar miembros inactivos en la app web (solo el propietario).
 
     🛏 <b>/rest</b>: proteger a alguien de la limpieza (por nombre, username o en respuesta).
-
-    🫣 <b>!ocultar</b>: ocultar a alguien de las estadísticas / reiniciar fecha de primera aparición.
 
     ⚙️ <b>/settings</b>: Ajustes del chat.
 
@@ -77,20 +75,20 @@ chart-bg-how-to-use = Envía el comando respondiendo a una foto/gif.
 
 chart-bg-change-restricted = Tienes temporalmente prohibido cambiar fondos.
 
-chart-bg-animation-donate-only = Los fondos animados solo para donadores /donate
+chart-bg-animation-donate-only = Los fondos animados son solo para donantes: /donate
 
 anon-user-unsupported-error = Parece que escribes en nombre de un chat o canal. Esto no está soportado.
 
 inactive-enter-page = Introduce el número de página.
-    !inactivos 1
+    /inactive 1
 
 empty-page-error = Esta página está vacía.
 
-settings-message = Ajustes de Girasol | Estadísticas
+settings-message = Ajustes de Sunflower | Estadísticas
 
     Gráficos {$charts}
-    Fondo del chat para !yo y !tu {$usechatbgforall}
-    Comandos de stats solo para admins {$statsadminsonly}
+    Fondo del chat para /i y /you {$usechatbgforall}
+    Comandos de estadísticas solo para admins {$statsadminsonly}
     Autodestrucción de mensajes {$selfdestructstats}
     Enlaces a cuentas {$userstatslink}
 
@@ -105,7 +103,7 @@ stats-empty-date = Parece que no hay estadísticas para esta fecha.
 stats-date-help = El formato debe ser:
     "stats 2025.04.13" o "/stats 2025.04.01 2025.04.14"
 
-stats-chat-period = 📊 Estadísticas de {$title} por {$period}
+stats-chat-period = 📊 Estadísticas de {$title}: {$period}
 
 stats-total-amount = Cantidad total
     "today" | "yesterday" | "weekRange" | "monthRange" | "yearRange" | "all"
@@ -207,12 +205,12 @@ button-change-language-menu = Cambiar idioma 🗣🌏
 settings-menu-donate-alert = ¡Función para donadores! Usa /donate en el chat.
 settings-menu-charts = Gráficos de estadísticas
 settings-menu-chat-bg-for-members = Fondo del chat para usuarios
-settings-menu-stats-cmd-admins-only = Stats solo para admins
+settings-menu-stats-cmd-admins-only = Estadísticas solo para admins
 settings-menu-selfdestruct-stats = Autodestrucción de mensajes
 settings-menu-users-link = Enlaces a perfiles
 # TELEGRAM BOT INTERFACE
 
-bot-name = Girasol | Estadísticas
+bot-name = Sunflower | Estadísticas
 bot-about = ¡Tu bot de estadísticas favorito! 😉
 bot-description = ¡Tu bot de estadísticas favorito! 😉
     https://sunstats.app/en/
@@ -220,16 +218,16 @@ bot-description = ¡Tu bot de estadísticas favorito! 😉
 bot-command-about = Sobre el bot
 bot-command-help = Ayuda y funciones
 bot-command-donate = Apoyar al bot
-bot-command-i = Mi estadística
-bot-command-you = Estadística de otro
-bot-command-stats = Estadística del chat
-bot-command-statsall = Estadística histórica
+bot-command-i = Mis estadísticas
+bot-command-you = Estadísticas de otro
+bot-command-stats = Estadísticas del chat
+bot-command-statsall = Estadísticas históricas
 bot-command-settings = Ajustes
 bot-command-tchats = Ranking de chats
 bot-command-w = Stats semana
 bot-command-m = Stats mes
 bot-command-y = Stats año
-bot-command-nick = Cambiar nick
+bot-command-nick = Cambiar apodo
 bot-command-setchatbg = Fondo del chat
 bot-command-setmybg = Mi fondo
 bot-command-lang = Cambiar idioma
@@ -239,11 +237,11 @@ bot-command-cleanup = Limpiar miembros inactivos
 
 error-ner-photos = Sin permiso para enviar fotos, gráficos desactivados. Actívalos en /settings tras dar permisos.
 error-smtn-went-wrong-call-admin = Algo salió mal. Avisa al admin.
-error-chat-owner-only = Solo para el dueño del chat.
+error-chat-owner-only = Solo para el propietario del chat.
 error-comamnd-once-per-day = Solo una vez al día.
 # PROMOTIONS
 
-promo-chart-animation = Pon un GIF de fondo!
+promo-chart-animation = ¡Pon un GIF de fondo!
 promo-chart-bg = Cambia el fondo gratis - /setmybg
 
 # MINI APP BUTTONS
@@ -271,7 +269,7 @@ chart-color-webapp = 🎨 El color del gráfico y de la fuente ahora se elige en
 
 # Group welcome (on joining a group) and the history import time estimate
 welcome-group =
-    🌻 Girasol está en el chat — ya cuento la actividad (no guardo el texto de los mensajes).
+    🌻 Sunflower está en el chat — ya cuento la actividad (no guardo el texto de los mensajes).
 
     • /stats — estadísticas y gráfico del chat
     • /i — tus estadísticas personales

@@ -24,7 +24,7 @@ help = 🌻Sunflower 统计机器人。
 
     🌻 <b>应用</b>：查看群聊和个人详细统计、自定义图表背景与配色、管理群聊设置 — 点击下方按钮或发送 /web。
 
-    📊 <b>stats | /stats</b>：查看昨天、今天、本周、本月、今年或指定日期的统计（例如 <code>/stats 2024.01.01</code> 或 <code>/stats 2024.01.01 2024.06.01</code>）。
+    📊 <b>/stats</b>：查看昨天、今天、本周（/w）、本月（/m）、今年（/y）、全部时间（/statsall）或指定日期的统计（例如 <code>/stats 2024.01.01</code> 或 <code>/stats 2024.01.01 2024.06.01</code>）。
 
     📈 <b>/i</b>：查看你的个人统计。
 
@@ -34,19 +34,17 @@ help = 🌻Sunflower 统计机器人。
 
     📉 <b>/inactive X</b>：按最早活跃时间查看群聊活跃列表（将 X 替换为页码）。
 
-    💅🏻 <b>/setMyBg</b>：更改 !me 和 !you 指令的图表背景（在图片说明中输入指令）。所有群聊通用。
+    💅🏻 <b>/setMyBg</b>：更改 /i 和 /you 指令的图表背景（在图片说明中输入指令）。所有群聊通用。
 
     💅🏻 <b>/setChatBg</b>：更改群聊统计指令的图表背景（在图片说明中输入指令）。
 
-    💅🏻 <b>!stats color</b>：更改统计图表或文字颜色。（赞助者专属）
+    🎨 <b>图表与文字颜色</b>：在 /web 中免费自由设置，支持实时预览。
 
     🏷 <b>/nick X</b>：设置自定义昵称（替换 X）
 
     🧹 <b>/cleanup</b>：在网页应用中清理不活跃成员（仅限群主）。
 
     🛏 <b>/rest</b>：保护某位成员不被清理（通过昵称、用户名或回复消息）。
-
-    🫣 <b>!hide</b>：将某位成员从统计中隐藏 / 重置其首次发言日期（通过昵称、用户名或回复消息）。
 
     ⚙️ <b>/settings</b>：群聊设置。
 
@@ -337,15 +335,15 @@ payments-id = 付款 ID
 payments-receipt = ✅ 已付款：<b>{$item}</b>，{$stars} ⭐。谢谢！
 payments-gift-received = 🎁 {$from} 送给你：<b>{$item}</b>！
 payments-contributed = ✅ 你贡献了 {$stars} ⭐。已筹集 {$raised} / {$goal} ⭐。若未按时达成目标，星星会自动退回。
-payments-funded = 🎉 你的 {$stars} ⭐ 让众筹达成目标！群组加速已开启。
+payments-funded = 🎉 你的 {$stars} ⭐ 让众筹达成目标！群组助力已开启。
 payments-funded-chat = 🚀 目标达成！群组获得：<b>{$item}</b>。感谢每一位参与者！
 payments-late-refund = 众筹在你的付款到达前已结束，{$stars} ⭐ 将自动退回给你。
 payments-limit-reached = 已达到上限，无法再添加。
-payments-price-changed = 账单打开期间价格已变动，请重新发起购买。
-payments-chat-upgraded = 该群组已升级为超级群组，此账单已失效，请从新群组重新发起购买。
+payments-price-changed = 付款页面打开期间价格已变动，请重新发起购买。
+payments-chat-upgraded = 该群组已升级为超级群组，此付款页面已失效，请从新群组重新发起购买。
 payments-limit-refund = 已达到上限，{$stars} ⭐ 将自动退回给你。
-payments-price-refund = 账单打开期间价格已变动，{$stars} ⭐ 将自动退回给你。请重新发起购买。
-payments-expired-chat = 群组加速众筹未能按时达成目标，所有贡献均已退回。
+payments-price-refund = 付款页面打开期间价格已变动，{$stars} ⭐ 将自动退回给你。请重新发起购买。
+payments-expired-chat = 群组助力众筹未能按时达成目标，所有贡献均已退回。
 payments-not-delivered = 我们已收到付款，但未能发放商品。请通过 /paysupport 联系我们并附上此 ID，我们会处理。
 payments-support =
     ⭐ <b>付款支持</b>

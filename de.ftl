@@ -12,7 +12,7 @@ start = 🌻 Sunflower | Statistik – der bequemste Weg, deine Chat-Aktivität 
 
     📊 Statistiken für einen Tag, eine Woche, einen Monat oder einen beliebigen anderen Zeitraum anzeigen.
     🎨 Einzigartige Statistik-Diagramme mit eigenem Hintergrund und Farben erstellen.
-    🧹 Enthält Tools zur Verwaltung der Teilnehmeraktivität: Inaktive Nutzer entfernen, Nutzer aus der Statistik ausblenden.
+    🧹 Enthält Tools zur Verwaltung der Aktivität der Mitglieder: Inaktive Nutzer entfernen, Nutzer aus der Statistik ausblenden.
     ⚙️ Möglichkeit, Statistik-Aufrufe einzuschränken, Profil-Links zu deaktivieren usw.
     🌟 Außerdem gibt es eine einzigartige Funktion: Passe den Hintergrund des Diagramms für dich und den Chat mit eigenen Bildern oder GIFs an!
 
@@ -45,7 +45,7 @@ help = 🌻Sunflower Statistik-Bot.
 
     🛏 <b>/rest</b>: Eine Person vor der Bereinigung schützen (per Name, Benutzername oder Antwort).
 
-    🫣 <b>!hide</b>: Eine Person aus der Statistik ausblenden / ihr Erstzulassungsdatum zurücksetzen (per Name, Benutzername oder Antwort).
+    🫣 <b>!hide</b>: Eine Person aus der Statistik ausblenden / das Datum des ersten Auftretens zurücksetzen (per Name, Benutzername oder Antwort).
 
     💸 <b>/refreshDonate</b>: Deinen Spender-Status oder den des Chats aktualisieren.
 
@@ -119,7 +119,7 @@ stats-period-yesterday = gestern
 stats-period-weekRange = die Woche
 stats-period-monthRange = den Monat
 stats-period-yearRange = das Jahr
-stats-period-all = die gesamte Zeit
+stats-period-all = den gesamten Zeitraum
 stats-period-prevWeekRange = die letzte Woche
 stats-period-prevMonthRange = den letzten Monat
 stats-period-prevYearRange = das letzte Jahr
@@ -140,7 +140,7 @@ stats-user-message = Statistiken{$name}
     - Woche: {$week}
     - Monat: {$month}
     - Jahr: {$year}
-    - Gesamtzeit: {$total}
+    - Gesamt: {$total}
 
     📅 Erste Nachricht: {$firstSeen}
 
@@ -186,7 +186,7 @@ history-scan-dont-needed = Ein Scan ist nicht nötig.
 
 history-scan-nor-invite = Gib mir die Berechtigung, Mitglieder einzuladen, oder mache den Chat öffentlich, damit ich den Scanner hinzufügen kann.
 
-history-scan-cant-start = Fehler beim Hinzufügen des Scanners. Stelle sicher, dass ich die Berechtigung habe, neue Mitglieder hinzuzufügen oder den Chat öffentlich zu machen.
+history-scan-cant-start = Fehler beim Hinzufügen des Scanners. Stelle sicher, dass ich Mitglieder hinzufügen darf, oder mache den Chat öffentlich.
 
 history-scan-finished = Erfolgreich gescannt und {$count} Nachrichten zur Statistik hinzugefügt!
 
@@ -267,13 +267,13 @@ error-ner-photos = Der Bot hat keine Berechtigung, Bilder zu senden, Diagramme w
 
 error-smtn-went-wrong-call-admin = Etwas ist schiefgelaufen. Bitte versuche es später erneut oder kontaktiere den Bot-Administrator.
 
-error-chat-owner-only = Nur für Chat-Besitzer.
+error-chat-owner-only = Nur für den Chat-Eigentümer.
 
 error-comamnd-once-per-day = Dieser Befehl ist nur einmal pro Tag verfügbar.
 
 # MONAY LAUNDERING
 
-promo-chart-animation = Ein GIF als Hintergrund festlegen!
+promo-chart-animation = Lege ein GIF als Hintergrund fest!
 
 promo-chart-bg = Hintergrund kostenlos ändern – /setmybg
 
@@ -302,7 +302,7 @@ chart-color-webapp = 🎨 Diagramm- und Schriftfarbe wählst du jetzt in der App
 
 # Group welcome (on joining a group) and the history import time estimate
 welcome-group =
-    🌻 Sunflower ist im Chat — zähle bereits die Aktivität (Nachrichtentexte speichere ich nicht).
+    🌻 Sunflower ist im Chat – ich zähle schon mit (Nachrichtentexte speichere ich nicht).
 
     • /stats — Chat-Statistik & Diagramm
     • /i — deine persönliche Statistik

@@ -15,7 +15,7 @@ start = 🌻 Sunflower | Statistics – the most convenient way to track your ch
     🎨 Generate unique statistics graphs with custom background and colors.
     🧹 It has tools for managing participant activity: removing inactive users, hiding users from statistics.
     ⚙️ There is an ability to limit statistics calls, disable links to accounts, etc.
-    🌟 Also it has a unique feature: customize background of the grap for yourself and the chat with your own images or GIFs!
+    🌟 Unique feature: customize the chart background for yourself and your chat with your own images or GIFs!
 
     👉 Learn more: soniashnyk.t.me
 
@@ -24,7 +24,7 @@ help = 🌻Sunflower Statistics Bot.
 
     🌻 <b>App</b>: detailed chat and profile stats, chart backgrounds and colors, chat settings — the button below or /web.
 
-    📊 <b>stats | /stats</b>: stats for yesterday, day, week, month, year, for a date (e.g., <code>/stats 2024.01.01</code> or <code>/stats 2024.01.01 2024.06.01</code>).
+    📊 <b>/stats</b>: chat stats for today — also /w, /m, /y, /statsall, or a period/date (e.g., <code>/stats week</code>, <code>/stats 2024.01.01</code>, or <code>/stats 2024.01.01 2024.06.01</code>).
 
     📈 <b>/i</b>: view your own statistics.
 
@@ -34,19 +34,17 @@ help = 🌻Sunflower Statistics Bot.
 
     📉 <b>/inactive X</b>: view the chat activity page from the oldest (replace X with the page number).
 
-    💅🏻 <b>/setMyBg</b>: Change the background for !me and !you commands (write the command in the image caption). Works in all chats.
+    💅🏻 <b>/setMyBg</b>: Change the background for /i and /you commands (write the command in the image caption). Works in all chats.
 
     💅🏻 <b>/setChatBg</b>: Change the background for chat statistics commands (write the command in the image caption).
 
-    💅🏻 <b>!stats color</b>: Change the chart or font color in statistics. (donation)
+    🎨 <b>Chart & font colors</b>: customize for free in the app (button below or /web).
 
     🏷 <b>/nick X</b>: set your preferred nickname (replace X)
 
     🧹 <b>/cleanup</b>: remove inactive members in the web app (owner only).
 
     🛏 <b>/rest</b>: protect a person from cleanup (by name, username, or reply).
-
-    🫣 <b>!hide</b>: hide a person from statistics / reset their first seen date (by name, username, or reply).
 
     ⚙️ <b>/settings</b>: Chat settings.
 
@@ -115,9 +113,9 @@ stats-total-amount = Total amount
 # Chat statistics for today / yesterday / all time / ...
 stats-period-today = today
 stats-period-yesterday = yesterday
-stats-period-weekRange = week
-stats-period-monthRange = month
-stats-period-yearRange = year
+stats-period-weekRange = the week
+stats-period-monthRange = the month
+stats-period-yearRange = the year
 stats-period-all = all time
 stats-period-prevWeekRange = last week
 stats-period-prevMonthRange = last month
@@ -276,7 +274,7 @@ error-smtn-went-wrong-call-admin = Something went wrong. Please try again later 
 
 error-chat-owner-only = Chat owner only.
 
-error-comamnd-once-per-day = This command available once per day.
+error-comamnd-once-per-day = This command is available once per day.
 
 # MONAY LAUNDERING
 

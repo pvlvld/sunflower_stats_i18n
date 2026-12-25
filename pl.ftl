@@ -3,7 +3,7 @@
 # KOMENDY
 
 change-locale = Aby zmienić język, kliknij jeden z przycisków poniżej.
-    Chcesz pomóc z tłumaczeniem? Napisz @pvlvld.
+    Chcesz pomóc z tłumaczeniem? Napisz do @pvlvld.
     /about - O bocie.
     
     Aktualnie wybrany: {$language}
@@ -12,43 +12,41 @@ start = 🌻 Sunflower Stats – najwygodniejszy sposób na śledzenie aktywnoś
 
     🔍 Co potrafi bot?
 
-    📊 Wyświetla Statystyka za dzień, tydzień, miesiąc lub dowolny okres.
+    📊 Wyświetla statystyki za dzień, tydzień, miesiąc lub dowolny okres.
     🎨 Generuje unikalne wykresy statystyk z własnymi tłami i kolorami.
     🧹 Narzędzia do zarządzania aktywnością członków.
-    ⚙️ Możliwość ograniczenia komend statystyk, wyłączenia linków do kont, itp.
+    ⚙️ Możliwość ograniczenia komend statystyk, wyłączenia linków do kont itp.
     🌟 Unikalna funkcja: personalizuj tło wykresów dla siebie i czatu własnymi obrazami!
 
     Dodaj bota, sprawdź aktywność i uczyń swój czat jeszcze ciekawszym! 💬
     👉 Dowiedz się więcej: soniashnyk.t.me
 
 help = 🌻Sunflower Stats.
-    <b>Sprawdź Statystyka i aktywność na swoim czacie:</b>
+    <b>Sprawdź statystyki i aktywność na swoim czacie:</b>
 
     🌻 <b>Aplikacja</b>: szczegółowe statystyki czatów i profili, tła i kolory wykresów, ustawienia czatu — przycisk poniżej lub /web.
 
-    📊 <b>stats | /stats</b>: Statystyka za wczoraj, dzień, tydzień, miesiąc, rok, według daty (np. <code>/stats 2024.01.01</code> lub <code>/stats 2024.01.01 2024.06.01</code>).
+    📊 <b>/stats</b>: statystyki czatu za dziś — także /w, /m, /y, /statsall lub okres/data (np. <code>/stats week</code>, <code>/stats 2024.01.01</code> lub <code>/stats 2024.01.01 2024.06.01</code>).
 
-    📈 <b>/i</b>: zobacz swoje Statystyka.
+    📈 <b>/i</b>: zobacz swoje statystyki.
 
-    📈 <b>/i</b>: zobacz swój osobisty ranking czatów i Statystyka (w prywatnej rozmowie z botem).
+    📈 <b>/i</b>: zobacz swój osobisty ranking czatów i statystyki (w prywatnej rozmowie z botem).
 
-    📈 <b>/you</b>: zobacz Statystyka innego użytkownika (po nazwie, nicku lub w odpowiedzi).
+    📈 <b>/you</b>: zobacz statystyki innego użytkownika (po nazwie, @username lub w odpowiedzi).
 
     📉 <b>/inactive X</b>: zobacz stronę aktywności czatu od najstarszych (zamień X na numer strony).
 
-    💅🏻 <b>/setMyBg</b>: Zmień tło dla komend !me i !you (napisz komendę w opisie obrazka). Działa we wszystkich czatach.
+    💅🏻 <b>/setMyBg</b>: Zmień tło dla komend /i i /you (napisz komendę w opisie obrazka). Działa na wszystkich czatach.
 
     💅🏻 <b>/setChatBg</b>: Zmień tło dla statystyk czatu (napisz komendę w opisie obrazka).
 
-    💅🏻 <b>!stats color</b>: Zmień kolor wykresu lub czcionki w statystykach. (donacja)
+    🎨 <b>Kolory wykresu i czcionki</b>: dostosuj za darmo w aplikacji (przycisk poniżej lub /web).
 
     🏷 <b>/nick X</b>: ustaw preferowany nick (zamień X)
 
     🧹 <b>/cleanup</b>: usuń nieaktywnych członków w aplikacji webowej (tylko właściciel).
 
-    🛏 <b>/rest</b>: chroń osobę przed czyszczeniem (po nazwie, nicku lub w odpowiedzi).
-
-    🫣 <b>!hide</b>: ukryj osobę ze statystyk / zresetuj datę pierwszego pojawienia się (po nazwie, nicku lub w odpowiedzi).
+    🛏 <b>/rest</b>: chroń osobę przed czyszczeniem (po nazwie, @username lub w odpowiedzi).
 
     ⚙️ <b>/settings</b>: Ustawienia czatu.
 
@@ -64,7 +62,7 @@ error = Coś poszło nie tak.
 
 unknown = nieznany
 
-user-not-found = ❌ Użytkownik nie znaleziony.
+user-not-found = ❌ Nie znaleziono użytkownika.
 
 active-del-success = ✅ Pomyślnie usunięto {$name} z aktywności i ukryto ze statystyk.
 
@@ -108,7 +106,7 @@ stats-empty-date = Wygląda na to, że nie ma statystyk dla tej daty.
 stats-date-help = Komenda powinna mieć taki format:
     "stats 2025.04.13" lub "/stats 2025.04.01 2025.04.14"
 
-stats-chat-period = 📊 Statystyka{$title} za {$period}
+stats-chat-period = 📊 Statystyki{$title} za {$period}
 
 stats-total-amount = Łączna liczba
 
@@ -135,13 +133,13 @@ first-user-message = Wygląda na to, że to Twoja pierwsza wiadomość na tym cz
 
 robot-sounds = 🤖 bip-bop
 
-stats-user-message = Statystyka{$name}
+stats-user-message = Statystyki{$name}
 
     - dzień: {$today}
     - tydzień: {$week}
     - miesiąc: {$month}
     - rok: {$year}
-    - za cały czas: {$total}
+    - cały czas: {$total}
 
     📅 Pierwsza wiadomość: {$firstSeen}
 
@@ -151,9 +149,9 @@ stats-global-chats-weekly = Najlepsze czaty z ostatniego tygodnia:
 
 chat-peak-days = Szczytowe dni w historii czatu.
 
-streak-title = 🔥 Najdłuższe serie w czacie
+streak-title = 🔥 Najdłuższe serie na czacie
     Szary płomień — dziś jeszcze nie pisał, seria skończy się o północy.
-streak-empty = W tym czacie nie ma jeszcze serii.
+streak-empty = Na tym czacie nie ma jeszcze serii.
 
 # VS
 
@@ -167,7 +165,7 @@ vs-title = ⚔️ Kto wygra?
 vs-chat-block = <b>{$title}</b>
     💬 Wiadomości: {$total}
     👥 Członkowie: {$users}
-    🔥 Aktywni w 30 dni: {$active}
+    🔥 Aktywni za 30 dni: {$active}
     🏆 Top 5:
     {$top}
 vs-user-block = <b>{$name}</b>
@@ -192,9 +190,9 @@ history-scan-finished = Pomyślnie przeskanowano i dodano {$count} wiadomości d
 
 history-scan-first-known-msg-older-than-chat = Pierwsza zapisana wiadomość w statystykach jest starsza niż pierwsza dostępna na czacie.
     Jeśli uważasz, że to błąd lub chcesz ponownie przeskanować czat, skontaktuj się z administratorem bota.
-history-scan-need-admin = Aby zaimportować historię czatu, zrób mnie administratorem z prawem zapraszania użytkowników, a potem wyślij /rescan.
+history-scan-need-admin = Aby zaimportować historię czatu, nadaj mi uprawnienia administratora z prawem zapraszania użytkowników, a potem wyślij /rescan.
 history-scan-hidden = Historia czatu jest ukryta przed nowymi członkami, więc skaner nie widzi starszych wiadomości. Otwórz ustawienia czatu → Historia czatu dla nowych członków → Widoczna, a potem wyślij /rescan. Po imporcie możesz ją znowu ukryć.
-history-scan-nothing-older = Nie ma nic starszego do zaimportowania: statystyki zaczynają się już od pierwszej dostępnej wiadomości w czacie.
+history-scan-nothing-older = Nie ma nic starszego do zaimportowania: statystyki zaczynają się już od pierwszej dostępnej wiadomości na czacie.
 history-scan-kicked = Skaner został usunięty z czatu podczas importu, często przez bota antyspamowego lub captcha. Wpuść go albo wstrzymaj tego bota i spróbuj ponownie.
 history-scan-unavailable = Import historii jest chwilowo niedostępny. Spróbuj później.
 history-scan-queued = Import historii w kolejce. Wynik napiszę tutaj.
@@ -235,24 +233,24 @@ bot-name = Sunflower Stats
 bot-about = Twój ulubiony bot statystyk! 😉
 
     Wykresy z własnym tłem!
-    Statystyka na dowolny dzień i okres!
+    Statystyki za dowolny dzień i okres!
     Kanał: @soniashnyk
 
 bot-description = Twój ulubiony bot statystyk! 😉
-    https://sunstats.app/en/
+    https://sunstats.app/pl/
 
 bot-command-about = O bocie
 bot-command-help = Komendy i funkcje bota
 bot-command-donate = Wesprzyj bota
-bot-command-i = Moje Statystyka
-bot-command-you = Statystyka użytkownika
-bot-command-stats = Statystyka czatu
-bot-command-statsall = Statystyka czatu za cały czas
+bot-command-i = Moje statystyki
+bot-command-you = Statystyki użytkownika
+bot-command-stats = Statystyki czatu
+bot-command-statsall = Statystyki czatu za cały czas
 bot-command-settings = Ustawienia bota
 bot-command-tchats = Ranking czatów
-bot-command-w = Statystyka tygodniowe
-bot-command-m = Statystyka miesięczne
-bot-command-y = Statystyka roczne
+bot-command-w = Statystyki tygodniowe
+bot-command-m = Statystyki miesięczne
+bot-command-y = Statystyki roczne
 bot-command-nick = Zmień nick
 bot-command-setchatbg = Zmień tło czatu
 bot-command-setmybg = Zmień moje tło
@@ -292,17 +290,17 @@ button-chat-settings = ⚙️ Ustawienia czatu
 chat-settings-webapp = ⚙️ Ustawienia czatu są teraz w aplikacji: otwórz je przyciskiem poniżej.
 button-chat-cleanup = 🧹 Otwórz czyszczenie
 chat-cleanup-webapp = 🧹 Czyszczenie nieaktywnych jest w aplikacji: przyciskiem poniżej wybierz, kto zostaje, a kto odchodzi.
-chat-cleanup-rest-usage = 🛏 <b>/rest</b>: chroń osobę przed czyszczeniem. Odpowiedz na jej wiadomość albo dodaj nazwę, @nick lub id. Lista chronionych jest w aplikacji.
+chat-cleanup-rest-usage = 🛏 <b>/rest</b>: chroń osobę przed czyszczeniem. Odpowiedz na jej wiadomość albo dodaj nazwę, @username lub id. Lista chronionych jest w aplikacji.
 chat-cleanup-user-protected = 🛏 {$name} jest chroniony(-a) przed czyszczeniem.
 chat-cleanup-done = 🧹 Czyszczenie zakończone: usunięto {$removed}, nie udało się {$failed}.
 chat-cleanup-stopped = 🧹 Czyszczenie zatrzymane: usunięto {$removed}, nie udało się {$failed}.
-chat-cleanup-no-rights = ⚠️ Czyszczenie zatrzymane: bot potrzebuje uprawnienia admina „Blokowanie użytkowników”. Usunięto wcześniej: {$removed}.
+chat-cleanup-no-rights = ⚠️ Czyszczenie zatrzymane: bot potrzebuje uprawnienia admina „Blokowanie użytkowników”. Zdążono usunąć: {$removed}.
 chat-cleanup-mention = 🧹 Ci członkowie są na liście czyszczenia nieaktywnych:
 chart-color-webapp = 🎨 Kolor wykresu i czcionki wybierasz teraz w aplikacji, od razu na podglądzie na żywo.
 
 # Group welcome (on joining a group) and the history import time estimate
 welcome-group =
-    🌻 Sunflower jest w czacie — już liczę aktywność (nie zapisuję treści wiadomości).
+    🌻 Sunflower jest na czacie — już liczę aktywność (nie zapisuję treści wiadomości).
 
     • /stats — statystyki i wykres czatu
     • /i — Twoje osobiste statystyki
@@ -320,7 +318,7 @@ scan-eta-queue = Czatów przed Tobą w kolejce: {$count}.
 scan-eta-under-min = < 1 min
 scan-eta-minutes = ~{$min}–{$max} min
 scan-eta-hours = ~{$min}–{$max} godz.
-history-scan-need-admin-retry = Aby zaimportować historię czatu, zrób mnie administratorem z prawem zapraszania użytkowników i ponownie naciśnij „{ button-welcome-import }”.
+history-scan-need-admin-retry = Aby zaimportować historię czatu, nadaj mi uprawnienia administratora z prawem zapraszania użytkowników i ponownie naciśnij „{ button-welcome-import }”.
 history-scan-hidden-retry = Historia czatu jest ukryta przed nowymi członkami, więc skaner nie widzi starszych wiadomości. Otwórz ustawienia czatu → Historia czatu dla nowych członków → Widoczna i ponownie naciśnij „{ button-welcome-import }”. Po imporcie możesz ją znowu ukryć.
 history-rescan-confirm =
     Przeczytać historię czatu jeszcze raz?
@@ -335,21 +333,21 @@ payments-over-goal = Do celu brakuje mniej gwiazdek. Otwórz zbiórkę ponownie 
 payments-try-later = Coś poszło nie tak. Spróbuj ponownie za minutę, gwiazdki nie zostały pobrane.
 payments-id = ID płatności
 payments-receipt = ✅ Opłacono: <b>{$item}</b>, {$stars} ⭐. Dziękujemy!
-payments-gift-received = 🎁 {$from} daje ci prezent: <b>{$item}</b>!
+payments-gift-received = 🎁 {$from} daje Ci prezent: <b>{$item}</b>!
 payments-contributed = ✅ Twój wkład: {$stars} ⭐. Zebrano {$raised} z {$goal} ⭐. Jeśli cel nie zostanie osiągnięty na czas, gwiazdki wrócą automatycznie.
-payments-funded = 🎉 Twoje {$stars} ⭐ domknęło zbiórkę! Boost czatu jest aktywny.
+payments-funded = 🎉 Twój wkład ({$stars} ⭐) domknął zbiórkę! Boost czatu jest aktywny.
 payments-funded-chat = 🚀 Cel osiągnięty! Czat otrzymuje: <b>{$item}</b>. Dziękujemy wszystkim za wkład!
-payments-late-refund = Zbiórka zamknęła się, zanim dotarła twoja płatność, więc {$stars} ⭐ wraca do ciebie automatycznie.
+payments-late-refund = Zbiórka zamknęła się, zanim dotarła Twoja płatność, więc automatycznie zwracamy Ci {$stars} ⭐.
 payments-limit-reached = Osiągnięto już maksimum, nie da się dodać więcej.
-payments-price-changed = Cena zmieniła się, gdy faktura była otwarta. Otwórz zakup jeszcze raz.
-payments-chat-upgraded = Ta grupa stała się supergrupą, więc ta faktura już nie działa. Otwórz zakup jeszcze raz z nowej grupy.
-payments-limit-refund = Osiągnięto już wcześniej maksimum, więc {$stars} ⭐ wraca do ciebie automatycznie.
-payments-price-refund = Cena zmieniła się, gdy faktura była otwarta, więc {$stars} ⭐ wraca do ciebie automatycznie. Otwórz zakup jeszcze raz.
+payments-price-changed = Cena zmieniła się, gdy okno płatności było otwarte. Otwórz zakup jeszcze raz.
+payments-chat-upgraded = Ta grupa stała się supergrupą, więc to okno płatności już nie działa. Otwórz zakup jeszcze raz z nowej grupy.
+payments-limit-refund = Osiągnięto już wcześniej maksimum, więc automatycznie zwracamy Ci {$stars} ⭐.
+payments-price-refund = Cena zmieniła się, gdy okno płatności było otwarte, więc automatycznie zwracamy Ci {$stars} ⭐. Otwórz zakup jeszcze raz.
 payments-expired-chat = Zbiórka na boost czatu nie osiągnęła celu na czas. Wszystkie wpłaty zwrócono.
-payments-not-delivered = Otrzymaliśmy płatność, ale nie udało się wydać zakupu. Napisz do nas przez /paysupport i podaj to ID, naprawimy to.
+payments-not-delivered = Otrzymaliśmy płatność, ale nie udało się aktywować zakupu. Napisz do nas przez /paysupport i podaj to ID, naprawimy to.
 payments-support =
     ⭐ <b>Pomoc w płatnościach</b>
 
-    Problem z zakupem albo potrzebujesz zwrotu? Napisz do @pvlvld i podaj ID płatności. Gwiazdki wracają na twoje saldo w Telegramie, a zakup zostaje anulowany. Wpłaty na zbiórkę, która nie osiągnęła celu, są zwracane automatycznie. Pomoc Telegrama nie obsługuje zakupów w tym bocie.
+    Problem z zakupem albo potrzebujesz zwrotu? Napisz do @pvlvld i podaj ID płatności. Gwiazdki wracają na Twoje saldo w Telegramie, a zakup zostaje anulowany. Wpłaty na zbiórkę, która nie osiągnęła celu, są zwracane automatycznie. Pomoc Telegrama nie obsługuje zakupów w tym bocie.
 payments-support-empty = Nic jeszcze nie kupiono.
 payments-support-history = Ostatnie płatności:

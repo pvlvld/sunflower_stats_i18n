@@ -7,7 +7,7 @@ change-locale = Pro změnu jazyka klikněte na jedno z tlačítek níže.
 
     Nyní vybráno: {$language}
 
-start = 🌻 Bot Slunečnice | Statistiky – nejpohodlnější způsob, jak sledovat aktivitu vašeho chatu!
+start = 🌻 Bot Sunflower | Statistiky – nejpohodlnější způsob, jak sledovat aktivitu vašeho chatu!
 
     🔍 Co bot umí?
 
@@ -20,38 +20,34 @@ start = 🌻 Bot Slunečnice | Statistiky – nejpohodlnější způsob, jak sle
     Přidejte bota, sledujte aktivitu a udělejte váš chat ještě zajímavějším! 💬
     👉 Zjistěte více: soniashnyk.t.me
 
-help = 🌻Bot statistik Slunečnice.
+help = 🌻 Bot statistik Sunflower.
     <b>Zjistěte statistiky a aktivitu ve vašem chatu:</b>
 
     🌻 <b>Aplikace</b>: podrobné statistiky chatů a profilů, pozadí a barvy grafů, nastavení chatu — tlačítko níže nebo /web.
 
-    📊 <b>Statistiky | /stats</b>: statistika včera, dnes, týden, měsíc, rok, podle data (např. <code>/stats 2024.01.01</code> nebo <code>/stats 2024.01.01 2024.06.01</code>).
+    📊 <b>/stats</b>: statistika chatu (také /w, /m, /y, /statsall nebo podle data, např. <code>/stats 2024.01.01</code> nebo <code>/stats 2024.01.01 2024.06.01</code>).
 
-    📈 <b>/i | !я</b>: zobrazit svou statistiku.
+    📈 <b>/i</b>: zobrazit svou statistiku.
 
     📈 <b>/i</b>: zobrazit osobní top chatů a statistiku (v dialogu s botem).
 
-    📈 <b>/you | !ти</b>: zobrazit cizí statistiku (username, jméno nebo v odpovědi).
+    📈 <b>/you</b>: zobrazit cizí statistiku (username, jméno nebo v odpovědi).
 
-    📉 <b>!інактив X / !неактив X</b>: zobrazit stránku aktivity chatu od nejstaršího (místo X číslo stránky).
+    📉 <b>/inactive X</b>: zobrazit stránku aktivity chatu od nejstaršího (místo X číslo stránky).
 
-    💅🏻 <b>!стата фон я | /setMyBg</b>: Změna pozadí pro příkazy !я a !ти (příkaz je třeba napsat do popisku k obrázku). Funguje ve všech chatech.
+    💅🏻 <b>/setmybg</b>: změna pozadí pro příkazy /i a /you (příkaz napište do popisku k obrázku nebo v odpovědi na něj). Funguje ve všech chatech.
 
-    💅🏻 <b>!стата фон чат | /setChatBg</b>: Změna pozadí pro příkazy statistik chatu (příkaz je třeba napsat do popisku k obrázku).
+    💅🏻 <b>/setchatbg</b>: změna pozadí pro příkazy statistik chatu (příkaz napište do popisku k obrázku nebo v odpovědi na něj).
 
-    💅🏻 <b>!стата колір</b>: Změna barvy grafu nebo písma ve statistikách.
-
-    🏷 <b>/nick | +нік X</b>: nastavit požadovanou přezdívku (místo X). Smazat přezdívku: -нік.
+    🏷 <b>/nick X</b>: nastavit požadovanou přezdívku (místo X). Smazat přezdívku: /nick.
 
     🧹 <b>/cleanup</b>: odstranit neaktivní členy ve webové aplikaci (jen vlastník).
 
     🛏 <b>/rest</b>: ochránit osobu před čištěním (podle jména, username nebo v odpovědi).
 
-    🫣 <b>!ссприховати</b>: skrýt osobu ze statistik / resetovat datum prvního objevení (podle jména, username nebo v odpovědi).
-
     ⚙️ <b>/settings</b>: Nastavení chatu.
 
-    🖼 Grafy statistik fungují pouze pro statistiky starší 3 dnů. Pokud jste bota právě přidali, brzy se objeví 😉!
+    🖼 Grafy statistik fungují pouze pro statistiky od 3 dnů dat. Pokud jste bota právě přidali, brzy se objeví 😉!
 
     Můj kanál: soniashnyk.t.me
 
@@ -84,16 +80,16 @@ chart-bg-animation-donate-only = Animovaná pozadí jsou dostupná pro přispěv
 anon-user-unsupported-error = Zdá se, že píšete jménem chatu nebo kanálu. Toto není podporováno.
 
 inactive-enter-page = Zadejte číslo stránky.
-    !неактив 1
+    /inactive 1
 
 empty-page-error = Tato stránka je prázdná.
 
-settings-message = Nastavení Slunečnice | Statistiky
+settings-message = Nastavení Sunflower | Statistiky
 
     Grafy statistik {$charts}
-    Pozadí chatu pro příkazy !я a !ти {$usechatbgforall}
+    Pozadí chatu pro příkazy /i a /you {$usechatbgforall}
     Příkazy statistik pouze pro adminy {$statsadminsonly}
-    Autodestrukce zpráv {$selfdestructstats}
+    Automatické mazání zpráv {$selfdestructstats}
     Odkazy na účty {$userstatslink}
 
 nick-max-length-error = Maximální délka přezdívky je 20 znaků.
@@ -105,7 +101,7 @@ nick-set-success = ✅ Přezdívka úspěšně nastavena: {$nickname}!
 stats-empty-date = Zdá se, že pro toto datum nejsou žádné statistiky.
 
 stats-date-help = Příkaz musí mít tento formát:
-    "стата 2025.04.13" nebo "/stats 2025.04.01 2025.04.14"
+    "/stats 2025.04.13" nebo "/stats 2025.04.01 2025.04.14"
 
 stats-chat-period = 📊 Statistiky{$title} za {$period}
 
@@ -114,8 +110,8 @@ stats-total-amount = Celkový počet
 # "today" | "yesterday" | "weekRange" | "monthRange" | "yearRange" | "all"
 # stats-chat-period -> $period <-
 # Статистика чату за сьогодні / вчора / весь час / ...
-stats-period-today = dnes
-stats-period-yesterday = včera
+stats-period-today = dnešek
+stats-period-yesterday = včerejšek
 stats-period-weekRange = týden
 stats-period-monthRange = měsíc
 stats-period-yearRange = rok
@@ -140,7 +136,7 @@ stats-user-message = Statistiky{$name}
     - týden: {$week}
     - měsíc: {$month}
     - rok: {$year}
-    - celou dobu: {$total}
+    - celkem: {$total}
 
     📅 První zpráva: {$firstSeen}
 
@@ -148,10 +144,10 @@ stats-global-chats-weekly = Top chaty za poslední týden:
 
     <blockquote>{$top}</blockquote>
 
-chat-peak-days = Špičkové dny v historii chatu.
+chat-peak-days = Nejaktivnější dny v historii chatu.
 
 streak-title = 🔥 Nejdelší série v chatu
-    Šedý plamen — dnes ještě nepsal, série skončí o půlnoci.
+    Šedý plamen — dnes zatím bez zpráv, série skončí o půlnoci.
 streak-empty = V tomto chatu zatím nejsou žádné série.
 
 # VS
@@ -222,14 +218,14 @@ settings-menu-chat-bg-for-members = Pozadí chatu pro členy
 
 settings-menu-stats-cmd-admins-only = Příkazy statistik pouze pro adminy
 
-settings-menu-selfdestruct-stats = Autodestrukce zpráv bota
+settings-menu-selfdestruct-stats = Automatické mazání zpráv bota
 
 settings-menu-users-link = Odkazy na účty členů
 
 
 # TELEGRAM BOT INTERFACE
 
-bot-name = Slunečnice | Statistiky
+bot-name = Sunflower | Statistiky
 
 bot-about = Tvůj oblíbený bot na statistiky! 😉
 
@@ -256,7 +252,7 @@ bot-command-nick = Změnit přezdívku
 bot-command-setchatbg = Změnit pozadí chatu
 bot-command-setmybg = Změnit moje pozadí
 bot-command-lang = Změnit jazyk bota
-bot-command-peakdays = Špičkové dny v historii chatu
+bot-command-peakdays = Nejaktivnější dny v historii chatu
 bot-command-cleanup = Vyčistit neaktivní členy
 
 # ERRORS
@@ -272,7 +268,7 @@ error-comamnd-once-per-day = Tento příkaz je dostupný jednou denně.
 
 # MONAY LAUNDERING
 
-promo-chart-animation = K dispozici je nastavení GIFu na pozadí!
+promo-chart-animation = Nastavte si na pozadí GIF!
 
 promo-chart-bg = Změnit pozadí zdarma - /setmybg
 
@@ -301,7 +297,7 @@ chart-color-webapp = 🎨 Barvu grafu a písma teď vybíráš v aplikaci, rovno
 
 # Group welcome (on joining a group) and the history import time estimate
 welcome-group =
-    🌻 Slunečnice je v chatu — už počítám aktivitu (texty zpráv neukládám).
+    🌻 Sunflower je v chatu — už počítám aktivitu (texty zpráv neukládám).
 
     • /stats — statistiky a graf chatu
     • /i — vaše osobní statistiky
@@ -349,6 +345,6 @@ payments-not-delivered = Platbu jsme přijali, ale nákup se nepodařilo doruči
 payments-support =
     ⭐ <b>Podpora plateb</b>
 
-    Problém s nákupem nebo potřebujete vrátit peníze? Napište @pvlvld a přiložte ID platby. Hvězdy se vrátí na váš zůstatek v Telegramu a nákup se zruší. Příspěvky do sbírky, která nedosáhla cíle, se vracejí automaticky. Podpora Telegramu nákupy v tomto botovi neřeší.
+    Problém s nákupem nebo potřebujete vrátit hvězdy? Napište @pvlvld a přiložte ID platby. Hvězdy se vrátí na váš zůstatek v Telegramu a nákup se zruší. Příspěvky do sbírky, která nedosáhla cíle, se vracejí automaticky. Podpora Telegramu nákupy v tomto botovi neřeší.
 payments-support-empty = Zatím jste nic nekoupili.
 payments-support-history = Poslední platby:
