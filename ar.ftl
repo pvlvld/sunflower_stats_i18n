@@ -28,8 +28,6 @@ help = 🌻 بوت إحصائيات Sunflower.
 
     📈 <b>/i</b>: عرض إحصائياتك الشخصية.
 
-    📈 <b>/i</b>: عرض أكثر محادثاتك نشاطًا وإحصائياتك الشخصية (في محادثة خاصة مع البوت).
-
     📈 <b>/you</b>: عرض إحصائيات مستخدم آخر (باسم المستخدم أو الاسم أو بالرد على رسالته).
 
     📉 <b>/inactive X</b>: عرض صفحة نشاط المحادثة من الأقدم (استبدل X برقم الصفحة).
@@ -121,11 +119,7 @@ stats-period-prevWeekRange = الأسبوع الماضي
 stats-period-prevMonthRange = الشهر الماضي
 stats-period-prevYearRange = السنة الماضية
 
-stats-user-top-chats = أكثر محادثاتك نشاطًا{$name}
-
-    <blockquote>{$top}</blockquote>
-
-    الإجمالي: {$totalMessages} رسالة.
+stats-user-in-app = 📈 إحصائياتك وأكثر محادثاتك نشاطًا أصبحت الآن في التطبيق.
 
 first-user-message = يبدو أن هذه أول رسالة لك في هذه المحادثة 🎉
 

@@ -29,8 +29,6 @@ help = 🌻 Bot statistik Sunflower.
 
     📈 <b>/i</b>: zobrazit svou statistiku.
 
-    📈 <b>/i</b>: zobrazit osobní top chatů a statistiku (v dialogu s botem).
-
     📈 <b>/you</b>: zobrazit cizí statistiku (username, jméno nebo v odpovědi).
 
     📉 <b>/inactive X</b>: zobrazit stránku aktivity chatu od nejstaršího (místo X číslo stránky).
@@ -120,11 +118,7 @@ stats-period-prevWeekRange = minulý týden
 stats-period-prevMonthRange = minulý měsíc
 stats-period-prevYearRange = minulý rok
 
-stats-user-top-chats = Osobní top chatů{$name}
-
-    <blockquote>{$top}</blockquote>
-
-    Celkem: {$totalMessages} zpráv.
+stats-user-in-app = 📈 Vaše statistiky a top chaty jsou nyní v aplikaci.
 
 first-user-message = Zdá se, že toto je vaše první zpráva v tomto chatu 🎉
 

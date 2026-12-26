@@ -28,8 +28,6 @@ help = 🌻Sunflower 統計機器人。
 
     📈 <b>/i</b>：檢視你的個人統計。
 
-    📈 <b>/i</b>：檢視你的個人熱門群組與統計（在與機器人的私訊中使用）。
-
     📈 <b>/you</b>：檢視其他使用者的統計（透過使用者名稱、暱稱或回覆訊息）。
 
     📉 <b>/inactive X</b>：依最早活躍時間檢視群組活躍清單（將 X 替換為頁碼）。
@@ -121,11 +119,7 @@ stats-period-prevWeekRange = 上週
 stats-period-prevMonthRange = 上個月
 stats-period-prevYearRange = 去年
 
-stats-user-top-chats = 個人熱門群組{$name}
-
-    <blockquote>{$top}</blockquote>
-
-    共 {$totalMessages} 則訊息。
+stats-user-in-app = 📈 你的統計和熱門群組現已移至應用程式中。
 
 first-user-message = 這似乎是你在這個群組裡的第一則訊息 🎉
 

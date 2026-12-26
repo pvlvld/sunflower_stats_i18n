@@ -30,8 +30,6 @@ help = 🌻Sunflower Stats.
 
     📈 <b>/i</b>: zobacz swoje statystyki.
 
-    📈 <b>/i</b>: zobacz swój osobisty ranking czatów i statystyki (w prywatnej rozmowie z botem).
-
     📈 <b>/you</b>: zobacz statystyki innego użytkownika (po nazwie, @username lub w odpowiedzi).
 
     📉 <b>/inactive X</b>: zobacz stronę aktywności czatu od najstarszych (zamień X na numer strony).
@@ -123,11 +121,7 @@ stats-period-prevWeekRange = poprzedni tydzień
 stats-period-prevMonthRange = poprzedni miesiąc
 stats-period-prevYearRange = poprzedni rok
 
-stats-user-top-chats = Osobisty ranking czatów{$name}
-
-    <blockquote>{$top}</blockquote>
-
-    Łącznie: {$totalMessages} wiadomości.
+stats-user-in-app = 📈 Twoje statystyki i ranking czatów są teraz w aplikacji.
 
 first-user-message = Wygląda na to, że to Twoja pierwsza wiadomość na tym czacie 🎉
 

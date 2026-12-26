@@ -27,8 +27,6 @@ help = 🌻 Bot de estadísticas Sunflower.
 
     📈 <b>/i</b>: ver mis estadísticas.
 
-    📈 <b>/i</b>: ver mi top personal de chats y estadísticas (en privado con el bot).
-
     📈 <b>/you</b>: ver estadísticas de otro (username, nombre o en respuesta).
 
     📉 <b>/inactive X</b>: ver la lista de actividad desde el más antiguo (X es el número de página).
@@ -118,11 +116,7 @@ stats-period-prevWeekRange = semana pasada
 stats-period-prevMonthRange = mes pasado
 stats-period-prevYearRange = año pasado
 
-stats-user-top-chats = Top personal de chats de {$name}
-
-    <blockquote>{$top}</blockquote>
-
-    Total: {$totalMessages} mensajes.
+stats-user-in-app = 📈 Tus estadísticas y tu top de chats ahora están en la aplicación.
 
 first-user-message = ¡Parece que este es tu primer mensaje en este chat! 🎉
 

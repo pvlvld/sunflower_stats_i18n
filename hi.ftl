@@ -31,8 +31,6 @@ help = 🌻 Sunflower सांख्यिकी बोट।
 
     📈 <b>/i</b>: अपने आँकड़े देखें।
 
-    📈 <b>/i</b>: अपनी व्यक्तिगत टॉप चैट और आँकड़े देखें (बोट के साथ निजी बातचीत में)।
-
     📈 <b>/you</b>: दूसरों के आँकड़े देखें (यूजरनेम, नाम या रिप्लाई के माध्यम से)।
 
     📉 <b>/inactive X</b>: सबसे पुराने सक्रिय सदस्यों का पेज देखें (X की जगह पेज नंबर)।
@@ -120,11 +118,7 @@ stats-period-prevWeekRange = पिछला सप्ताह
 stats-period-prevMonthRange = पिछला महीना
 stats-period-prevYearRange = पिछला वर्ष
 
-stats-user-top-chats = {$name} की व्यक्तिगत टॉप चैट
-
-    <blockquote>{$top}</blockquote>
-
-    कुल: {$totalMessages} संदेश।
+stats-user-in-app = 📈 आपके आँकड़े और टॉप चैट अब ऐप में हैं।
 
 first-user-message = ऐसा लगता है कि इस चैट में यह आपका पहला संदेश है 🎉
 

@@ -28,8 +28,6 @@ help = 🌻Sunflower İstatistik Botu.
 
     📈 <b>/i</b>: kendi istatistiklerini görüntüle.
 
-    📈 <b>/i</b>: kişisel en aktif sohbetlerini ve istatistiklerini görüntüle (botla özel sohbette).
-
     📈 <b>/you</b>: başka bir kullanıcının istatistiklerini görüntüle (kullanıcı adı, isim veya yanıt ile).
 
     📉 <b>/inactive X</b>: en eskiden başlayarak sohbet aktivite sayfasını görüntüle (X yerine sayfa numarası yaz).
@@ -121,11 +119,7 @@ stats-period-prevWeekRange = geçen hafta
 stats-period-prevMonthRange = geçen ay
 stats-period-prevYearRange = geçen yıl
 
-stats-user-top-chats = En aktif sohbetler:{$name}
-
-    <blockquote>{$top}</blockquote>
-
-    Toplam: {$totalMessages} mesaj.
+stats-user-in-app = 📈 İstatistiklerin ve en aktif sohbetlerin artık uygulamada.
 
 first-user-message = Görünüşe göre bu, sohbetteki ilk mesajın 🎉
 

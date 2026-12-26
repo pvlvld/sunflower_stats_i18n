@@ -28,8 +28,6 @@ help = 🌻Sunflower Statistics Bot.
 
     📈 <b>/i</b>: view your own statistics.
 
-    📈 <b>/i</b>: view your personal top chats and statistics (in a private chat with the bot).
-
     📈 <b>/you</b>: view another user's statistics (by username, name, or reply).
 
     📉 <b>/inactive X</b>: view the chat activity page from the oldest (replace X with the page number).
@@ -121,11 +119,7 @@ stats-period-prevWeekRange = last week
 stats-period-prevMonthRange = last month
 stats-period-prevYearRange = last year
 
-stats-user-top-chats = Personal top chats{$name}
-
-    <blockquote>{$top}</blockquote>
-
-    Total: {$totalMessages} messages.
+stats-user-in-app = 📈 Your stats and top chats are now in the app.
 
 first-user-message = It looks like this is your first message in this chat 🎉
 
