@@ -17,7 +17,8 @@ start = 🌻 Sunflower | İstatistikler – sohbet aktiviteni takip etmenin en k
     ⚙️ İstatistik komutlarını kısıtlama, profil bağlantılarını kapatma gibi ayarlar yapabilirsin.
     🌟 Benzersiz özellik: Hem kendin hem de sohbet için grafik arka planını kendi görsellerin veya GIF'lerinle özelleştir!
 
-    👉 Daha fazla bilgi: soniashnyk.t.me
+    👉 Daha fazla bilgi: https://sunstats.app/tr/
+    📰 Haber kanalı: @soniashnyk
 
 help = 🌻Sunflower İstatistik Botu.
     <b>Sohbetindeki istatistikleri ve aktiviteyi takip et:</b>

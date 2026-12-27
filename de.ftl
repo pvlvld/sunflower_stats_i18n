@@ -16,7 +16,8 @@ start = 🌻 Sunflower | Statistik – der bequemste Weg, deine Chat-Aktivität 
     ⚙️ Möglichkeit, Statistik-Aufrufe einzuschränken, Profil-Links zu deaktivieren usw.
     🌟 Außerdem gibt es eine einzigartige Funktion: Passe den Hintergrund des Diagramms für dich und den Chat mit eigenen Bildern oder GIFs an!
 
-    👉 Mehr erfahren: soniashnyk.t.me
+    👉 Mehr erfahren: https://sunstats.app/de/
+    📰 News-Kanal: @soniashnyk
 
 help = 🌻Sunflower Statistik-Bot.
     <b>Überprüfe die Statistik und Aktivität in deinem Chat:</b>
@@ -233,7 +234,7 @@ bot-about = Dein Lieblings-Statistik-Bot! 😉
     Kanal: @soniashnyk
 
 bot-description = Dein Lieblings-Statistik-Bot! 😉
-    https://sunstats.app/en/
+    https://sunstats.app/de/
 
 bot-command-about = Über den Bot
 bot-command-help = Bot-Befehle und Funktionen

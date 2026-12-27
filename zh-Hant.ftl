@@ -17,7 +17,8 @@ start = 🌻 Sunflower | 統計 – 追蹤群組活躍度最便捷的方式！
     ⚙️ 支援限制統計指令的使用、關閉帳號連結等設定。
     🌟 還有獨特功能：用你自己的圖片或 GIF 為個人和群組自訂圖表背景！
 
-    👉 瞭解更多：soniashnyk.t.me
+    👉 瞭解更多：https://sunstats.app/zh-Hant/
+    📰 新聞頻道：@soniashnyk
 
 help = 🌻Sunflower 統計機器人。
     <b>檢視群組統計資料與活躍度：</b>

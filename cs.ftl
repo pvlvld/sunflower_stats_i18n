@@ -18,7 +18,8 @@ start = 🌻 Bot Sunflower | Statistiky – nejpohodlnější způsob, jak sledo
     🌟 Unikátní funkce: personalizujte si pozadí grafů pro sebe a chat vlastními obrázky!
 
     Přidejte bota, sledujte aktivitu a udělejte váš chat ještě zajímavějším! 💬
-    👉 Zjistěte více: soniashnyk.t.me
+    👉 Zjistěte více: https://sunstats.app/en/
+    📰 Kanál s novinkami: @soniashnyk
 
 help = 🌻 Bot statistik Sunflower.
     <b>Zjistěte statistiky a aktivitu ve vašem chatu:</b>

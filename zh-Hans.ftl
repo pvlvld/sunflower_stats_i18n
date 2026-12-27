@@ -17,7 +17,8 @@ start = 🌻 Sunflower | 统计 – 追踪群聊活跃度最便捷的方式！
     ⚙️ 支持限制统计指令调用、关闭账号链接等设置。
     🌟 还有独特功能：用你自己的图片或 GIF 为个人和群聊自定义图表背景！
 
-    👉 了解更多：soniashnyk.t.me
+    👉 了解更多：https://sunstats.app/zh-Hans/
+    📰 新闻频道：@soniashnyk
 
 help = 🌻Sunflower 统计机器人。
     <b>查看群聊统计数据与活跃度：</b>

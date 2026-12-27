@@ -17,7 +17,8 @@ start = 🌻 Sunflower | Statistics – the most convenient way to track your ch
     ⚙️ There is an ability to limit statistics calls, disable links to accounts, etc.
     🌟 Unique feature: customize the chart background for yourself and your chat with your own images or GIFs!
 
-    👉 Learn more: soniashnyk.t.me
+    👉 Learn more: https://sunstats.app/en/
+    📰 News channel: @soniashnyk
 
 help = 🌻Sunflower Statistics Bot.
     <b>Check statistics and activity in your chat:</b>

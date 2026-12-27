@@ -16,7 +16,8 @@ start = 🌻 Bot Sunflower | Estadísticas – ¡la forma más cómoda de seguir
     🌟 Función única: ¡personaliza el fondo de los gráficos para ti y para el chat con tus propias imágenes!
 
     ¡Añade el bot, explora la actividad y haz tu chat aún más interesante! 💬
-    👉 Saber más: soniashnyk.t.me
+    👉 Saber más: https://sunstats.app/es/
+    📰 Canal de novedades: @soniashnyk
 
 help = 🌻 Bot de estadísticas Sunflower.
     Consulta las estadísticas y la actividad de tu chat:
@@ -207,7 +208,7 @@ settings-menu-users-link = Enlaces a perfiles
 bot-name = Sunflower | Estadísticas
 bot-about = ¡Tu bot de estadísticas favorito! 😉
 bot-description = ¡Tu bot de estadísticas favorito! 😉
-    https://sunstats.app/en/
+    https://sunstats.app/es/
 
 bot-command-about = Sobre el bot
 bot-command-help = Ayuda y funciones

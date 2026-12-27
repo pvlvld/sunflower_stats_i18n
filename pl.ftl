@@ -19,7 +19,8 @@ start = 🌻 Sunflower Stats – najwygodniejszy sposób na śledzenie aktywnoś
     🌟 Unikalna funkcja: personalizuj tło wykresów dla siebie i czatu własnymi obrazami!
 
     Dodaj bota, sprawdź aktywność i uczyń swój czat jeszcze ciekawszym! 💬
-    👉 Dowiedz się więcej: soniashnyk.t.me
+    👉 Dowiedz się więcej: https://sunstats.app/pl/
+    📰 Kanał z nowościami: @soniashnyk
 
 help = 🌻Sunflower Stats.
     <b>Sprawdź statystyki i aktywność na swoim czacie:</b>
