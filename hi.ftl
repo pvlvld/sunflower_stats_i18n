@@ -20,7 +20,7 @@ start = 🌻 Sunflower बोट | आँकड़े - आपके चैट �
     🌟 अनूठी विशेषता: अपने और चैट के लिए कस्टम छवियों के साथ ग्राफ पृष्ठभूमि को वैयक्तिकृत करें!
 
     बोट जोड़ें, गतिविधि का पता लगाएं और अपनी चैट को और भी दिलचस्प बनाएं! 💬
-    👉 अधिक जानें: https://sunstats.app/en/
+    👉 अधिक जानें: https://sunstats.app/hi/
     📰 समाचार चैनल: @soniashnyk
 
 help = 🌻 Sunflower सांख्यिकी बोट।
@@ -226,7 +226,7 @@ bot-about = आपका पसंदीदा सांख्यिकी ब�
     चैनल: @soniashnyk
 
 bot-description = आपका पसंदीदा सांख्यिकी बोट! 😉
-    https://sunstats.app/en/
+    https://sunstats.app/hi/
 
 bot-command-about = बोट के बारे में
 bot-command-help = बोट की कमांड और सुविधाएँ

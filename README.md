@@ -2,7 +2,7 @@
 
 [![Telegram Bot](https://img.shields.io/badge/Telegram-@SunStatsApp-2AABEE?logo=telegram&logoColor=white)](https://t.me/SunStatsApp)
 [![Website](https://img.shields.io/badge/Website-sunstats.app-f5c400)](https://sunstats.app/en)
-[![Languages](https://img.shields.io/badge/Bot%20Locales-11%20Active-22c55e)](#localization-status)
+[![Languages](https://img.shields.io/badge/Bot%20Locales-14%20Active-22c55e)](#localization-status)
 [![Check Locales](https://github.com/pvlvld/sunflower_stats_i18n/actions/workflows/check-locales.yml/badge.svg)](https://github.com/pvlvld/sunflower_stats_i18n/actions/workflows/check-locales.yml)
 [![Format](<https://img.shields.io/badge/Format-Fluent%20(.ftl)-6366f1>)](https://projectfluent.org/)
 
@@ -26,7 +26,7 @@ Official community localization repository for **Sunflower Stats** ([@SunStatsAp
 
 The bot uses [Mozilla Fluent](https://projectfluent.org/) (`.ftl`), currently containing **>200 keys** (`en.ftl` is the source reference).
 
-### Active Bot Locales (11 + 1 Easter Egg)
+### Active Bot Locales (14 + 1 Easter Egg)
 
 | Locale    | Language                         | File                           | Status                           |
 | :-------- | :------------------------------- | :----------------------------- | :------------------------------- |
@@ -39,13 +39,17 @@ The bot uses [Mozilla Fluent](https://projectfluent.org/) (`.ftl`), currently co
 | `ar`      | Arabic (العربية)                 | [`ar.ftl`](./ar.ftl)           | Complete · native review welcome |
 | `cs`      | Czech (Čeština)                  | [`cs.ftl`](./cs.ftl)           | Complete · native review welcome |
 | `hi`      | Hindi (हिन्दी)                   | [`hi.ftl`](./hi.ftl)           | Complete · native review welcome |
+| `pt`      | Portuguese, Brazil (Português)   | [`pt.ftl`](./pt.ftl)           | Complete · native review welcome |
+| `id`      | Indonesian (Bahasa Indonesia)    | [`id.ftl`](./id.ftl)           | Complete · native review welcome |
+| `uz`      | Uzbek, Latin (Oʻzbekcha)         | [`uz.ftl`](./uz.ftl)           | Complete · native review welcome |
+| `kk`      | Kazakh (Қазақша)                 | [`kk.ftl`](./kk.ftl)           | Complete · native review welcome |
 | `zh-Hans` | Chinese Simplified (简体中文)    | [`zh-Hans.ftl`](./zh-Hans.ftl) | Complete · native review welcome |
 | `zh-Hant` | Chinese Traditional (繁體中文)   | [`zh-Hant.ftl`](./zh-Hant.ftl) | Complete · native review welcome |
 | `ks`      | Cat-Ukrainian meme mode (котяча) | [`ks.ftl`](./ks.ftl)           | Hidden Easter egg                |
 
 ### Looking for Contributors (Stubs / New Languages)
 
-Starter files already exist for **`fr`**, **`it`**, **`pt`**, **`ja`**, **`ko`**, **`id`**, and **`be`** — pull requests completing any of these (or adding another language) are very welcome!
+Starter files already exist for **`fr`**, **`it`**, **`ja`**, **`ko`**, and **`be`** — pull requests completing any of these (or adding another language) are very welcome!
 
 ---
 
